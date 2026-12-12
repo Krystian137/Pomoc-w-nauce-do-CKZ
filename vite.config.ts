@@ -6,6 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    base: process.env.GITHUB_ACTIONS ? '/Pomoc-w-nauce-do-CKZ/' : '/',
     plugins: [
       react(),
       tailwindcss(),
