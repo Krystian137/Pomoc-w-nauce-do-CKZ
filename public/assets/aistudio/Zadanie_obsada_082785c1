@@ -1,0 +1,103 @@
+﻿Zadanie 4 - obsada
+Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Gdańsk (PL) do Zagrzebia (HR). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* Pora nocna obowiązuje od 01:00 do 05:00.
+* Przed wyjazdem w bazie: 1,0 godzina innej pracy (formalności, przygotowanie pojazdu).
+* Załoga rozpoczyna pracę z Gdańska : środa, godz. 06:00.
+* Odległość z Gdańska do granicy to 570 km
+* Łączny dystans: 2530 km
+* Prędkość jazdy w Polsce to 60 km/h, zagranicą 70 km/h
+* Po przejechaniu 640 km jeden z kierowców zatrzymuje się żeby sprawdzić mocowania ładunku na 30 min
+* Po dojechaniu do Zagrzebia załoga załatwia niezbędne formalności administracyjne przez 2h
+* Czas rozładunku pojazdu w Zagrzebiu to 1h pod nadzorem załogi
+* W drodze powrotnej po 280km nastąpi załadunek pojazdu, który potrwa 2h
+* Firma w Zagrzebiu otwarta jest 24/7
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy Gdańsk – Zagrzeb oraz zaproponować i uzasadnić liczebność obsady.
+Etap 2: Opracować plan przejazdu Gdańsk – Zagrzeb w możliwie najkrótszym czasie zgodnie z przepisami biorąc pod uwagę fakt, że powrót musi nastąpić w tym samym tygodniu.
+Etap 3: Opracować plan powrotu Zagrzeb – Gdańsk w możliwie najkrótszym czasie zgodnie z przepisami. Dodatkowo należy podać, o której godzinie, bez zwłoki, może rozpocząć kurs powrotny po załadunku.
+Etap 4: Ustalić, czy załoga jest w stanie wykonać 4 takie same kursy tam i z powrotem w następnych dwóch tygodniach. 
+________________
+Zadanie 4 - odpowiedź
+Krok 1: łączny czas jazdy
+Polska - 570 km ÷ 60km/h = 9,5h
+Zagranica - 1960 km ÷ 70km/h = 28h
+Razem: 9,5h + 28h = 37,5h
+
+
+Należy wybrać obsadę w postaci załogi dwuosobowej, ponieważ liczba godzin pełnego przewozu (tam+powrot) przekracza zdolności jednego kierowcy - 37,5h x 2 = 75h
+
+
+Krok 2: Plan realizacji przewozu Gdańsk – Zagrzeb
+  
+
+  
+
+Krok 3: Plan powrotu do załadunku
+
+
+  
+
+Krok 4: liczba kursów
+Cała trasa w dwie strony: 37,5h x 2 = 75h
+Jazda załogi: 90h x 2 = 180h
+Ilość kursów: 180h ÷ 75h = 2,4 - 2 pełne kursy
+
+
+Odp. Załoga w kolejnych dwóch tygodniach nie będzie mogła wykonać 4 kursów. 
+________________
+Zadanie 5 - obsada 
+Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Piły (PL) do Brest (FR). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* Pora nocna obowiązuje od 01:00 do 05:00.
+* Przed wyjazdem w bazie: 1,5h załatwiania formalności przed wyjazdem.
+* Załoga rozpoczyna pracę w poniedziałek, godz. 05:00.
+* Odległość z Piły do granicy to 825 km
+* Łączny dystans: 2665 km
+* Prędkość jazdy w Polsce to 75 km/h, za granicą 80 km/h
+* Po przejechaniu 562,5 km załoga zatrzymuje się na 30 min żeby sprawdzić mocowania ładunku
+* Po przejechaniu 112,5 km od ostatniego zatrzymania żeby sprawdzić mocowania ładunku, załoga zatrzymuje się na doładunek, który trwa 1h
+* Załoga po 1665 km od Piły zatrzymuje się w Paryżu w celu częściowego załadunku, który trwa 1h pod nadzorem jednego kierowcy.
+* Po dojechaniu do Brest załoga załatwia niezbędne formalności administracyjne przez 1h
+* Rozładunek i ponowny załadunek w Brest trwa 2h pod nadzorem obu kierowców.
+* Firma w Brest jest otwarta 24/7
+* Pojazd wraca tą samą trasą przez Paryż oddalonego 960 km od Brest, gdzie przebiegają czynności załadunkowe przez 1h
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy Piła– Brest.
+Etap 2: Opracować plan przejazdu Piła– Brest zgodnie z przepisami. Należy wyraźnie wyszczególnij czynności poszczególnych kierowców na trasie.
+Etap 3: Opracować plan powrotu Brest – Piła. Zaplanować godzinę rozładunku i załadunku. Plan należy opracować do zakończenia czynności załadunkowych w Paryżu.
+Etap 4: Ustalić, czy załoga jest w stanie wykonać 2 takie same kursy tam i z powrotem w następnych dwóch tygodniach. 
+________________
+Zadanie 5 - odpowiedź
+
+
+Krok 1: łączny czas jazdy
+Polska - 825 km ÷ 75km/h = 11h
+Zagranica - 1840 km ÷ 80km/h = 23h
+Razem: 11h + 23h = 34h
+
+
+Krok 2: Plan realizacji przewozu Piła – Brest
+  
+
+  
+
+Krok 3: Plan realizacji przewozu Brest – Piła
+  
+
+Krok 4: liczba kursów
+Cała trasa w dwie strony: 34h x 2 = 68h
+Jazda załogi: 90h x 2 = 180h
+Ilość kursów: 180h ÷ 68h = 2,65 - 2 pełne kursy
+
+
+Odp. Załoga w kolejnych dwóch tygodniach będzie mogła wykonać 2 pełne kursy. 
+________________

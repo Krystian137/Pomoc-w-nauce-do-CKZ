@@ -1,0 +1,161 @@
+﻿Zadanie 7
+Jest Pan/Pani właścicielem firmy NordLine Logistics z siedzibą w Częstochowie, zajmującej się międzynarodowym transportem towarów. Firma podpisała kontrakt na regularny przewóz sprzętu przemysłowego do odbiorcy w Oslo (Norwegia). Przewóz realizuje jeden kierowca samochodem ciężarowym o DMC powyżej 3,5 t. Przeprawa promowa odbędzie się z Gdyni do Karlskrony (Szwecja). Powrót tą samą trasą. Na potrzeby ewidencji czasu pracy kierowców, pracodawca ustalił, że pora nocna trwa od 00:00 do 04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* przed rozpoczęciem podróży kierowca w Częstochowie załatwia formalności związane z wyjazdem – 1,0 godziny,
+* wyjazd z bazy z Częstochowy – poniedziałek, godz. 07:00,
+* odległość Częstochowy – Gdynia (terminal promowy) – 665 km,
+* odległość Karlskrona – Oslo – 630 km,
+* prom Gdynia – Karlskrona płynie 9 godzin (z miejscem do spania)
+* odprawa promowa trwa 1 godzinę przed wypłynięciem w drodze do Oslo
+* czas zjazdu z promu po dopłynięciu – 30 minut,
+* pierwszy prom z Gdyni wypływa o 07:00, następne co 12 godzin
+* średnia prędkość pojazdu 70 km/h,
+* w drodze do Oslo, po 315 km od Karlskrony, kierowca zatrzymuje się na załadunek częściowy (1,5 h pod nadzorem),
+* rozładunek w Oslo trwa 1,5 h (pod nadzorem), a ponowny załadunek 2,0 h (bez nadzoru)
+* firma odbiorcy i nadawcy czynna 24/7,
+* należy tak zaplanować harmonogram, aby kierowca do miejsca rozładunku dotarł do godziny 20:00 we wtorek.
+* Wjazd na powrotny prom w Karlskrony do Gdyni trwa 15 min.
+
+
+Należy:
+Etap 1: Obliczyć czas jazdy z Częstochowy do Oslo.
+Etap 2: Opracować szczegółowy plan realizacji przewozu Częstochowa - Oslo dla kierowcy, uwzględniając czas jazdy, inną pracę, przerwy i odpoczynki dobowo.
+Etap 3: Opracować plan powrotu (Oslo–Częstochowa) do momentu wjazdu kierowcy na prom w Karlskronie.
+Etap 4: Obliczyć, ile pełnych kursów (tam + powrót) kierowca może wykonać:
+* w ciągu jednego tygodnia,
+* w ciągu dwóch kolejnych tygodni.
+Wynik uzasadnić zgodnie z limitami 56 h jazdy/tydzień i 90 h w dwóch tygodniach.
+________________
+
+
+Zadanie 7 - odpowiedź
+Krok 1: łączny czas jazdy
+Częstochowa - Gdynia: 665 km ÷ 70 km/h = 9,5h
+Karlskrony - Oslo: 630 km ÷ 70 km/h = 9h
+Razem: 18,5h - 1295 km
+
+
+Krok 2: Plan realizacji przewozu Częstochowa – Oslo
+  
+
+  
+
+
+
+Udało się dojechać kierowcy do miejsca rozładunku do wtorku do godz. 20:00.
+
+
+Krok 3: Plan powrotu przewozu Oslo – Częstochowa 
+  
+
+Krok 4: Obliczyć, ile pełnych kursów kierowca może wykonać
+Pełny kurs: 18,5h x 2 = 37h
+Liczba kursów w ciągu jednego tygodnia (56h): 56h ÷ 37h = 1,51 - 1 pełny kurs
+Liczba kursów w ciągu dwóch kolejnych tygodni (90h): 90h ÷ 37h = 2,43 - 2 pełne kursy
+
+
+Odp. Kierowca w ciągu tygodnia może wykonać 1 pełny kurs, a w ciągu dwóch tygodni 2 pełne kursy.
+
+
+________________
+
+
+Zadanie 8 
+Jesteś właścicielem firmy BalticRoad z siedzibą w Radomiu. Firma realizuje regularne dostawy do odbiorcy w Gudhjem (Dania, Bornholm). Przewóz wykonuje jeden kierowca zestawem pow. 3,5 t DMC. Przeprawa promowa: Gdańsk → Rønne (z kojami). Powrót tą samą trasą. Pora nocna w firmie: 00:00–04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* Start z bazy w Radomiu: poniedziałek 05:30.
+* Średnia prędkość na całej trasie to 60 km/h
+* Radom → Płock: 315 km.
+* W Płocku: podpięcie naczepy + dokumenty: 45 min.
+* Płock → Bydgoszcz: 165 km; w Bydgoszczy rozład./załad. 45 min bez nadzoru
+* Bydgoszcz → Gdańsk (terminal): 120 km.
+* Odprawa promowa trwa 45 min
+* Prom wypływa 16:00 (kolejne co 8 h: 00:00, 08:00). Czas rejsu 5,5 h.
+* Zjazd z promu w Rønne: 30 min.
+* Rønne → Gudhjem: 30 km
+* Rozładunek w Gudhjem: 40 min pod nadzorem
+* Firma czynna 24/7.
+* dojazd DO ROZŁADUNKU w Gudhjem najpóźniej we wtorek 14:00.
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy Radom → Gudhjem.
+Etap 2: Opracować szczegółowy plan realizacji przewozu Radom → Gudhjem dla kierowcy, uwzględniając czas jazdy, inną pracę, przerwy i odpoczynki dobowo. 
+________________
+Zadanie 8 - odpowiedź
+Krok 1: łączny czas jazdy
+Radom → Płock: 315 km ÷ 60 km/h = 5,25 h (5 h 15 min)
+Płock → Bydgoszcz: 165 km ÷ 60 km/h = 2,75 h (2 h 45 min)
+Bydgoszcz → Gdańsk (terminal): 120 km ÷ 60 km/h = 2,0 h
+Rønne → Gudhjem: 30 km ÷ 60 km/h = 0,5 h
+Razem: 10,5h
+
+
+Krok 2: plan przewozu
+  
+
+
+
+________________
+
+
+Zadanie 11 
+Komentarz: warto wrócić przed robieniem tego zadania do lekcji o czasie pracy kierowców: "Prom" - dzień 3.
+Jesteś właścicielem firmy przewozowej, która realizuje przewozy towarów z Raciborza do Malmo w Szwecji. Przeprawa promowa następuje z Gdyni do Ystad w Szwecji. Prom odpływa z Gdyni jak i Ystad codziennie. Pierwszy prom wypływa o 06:00, a ostatni o 21:00, następne co 3 godziny. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców. Przewóz realizuje jeden kierowca zestawem powyżej 3,5 t DMC. Pora nocna ustalona przez firmę to 00:00-04:00.
+
+
+Dane i założenia:
+* W poprzednim tygodniu kierowca wykorzystał 50h jazdy
+* Odległość od bazy w Raciborzu do Gdyni to 600 km
+* Odległość od portu w Ystad do Malmo wynosi 560 km
+* Po 270 km jazdy pod Łodzią odbywa się doładunek towaru, który trwa 30 min
+* Średnia prędkość jazdy w Polsce wynosi 60 km/h a w Szwecji 80 km/h
+* Przewóz kierowca rozpoczyna o 06:00 w poniedziałek
+* Wjazd na prom trwa 30 min (trzeba się stawić na miejscu godzinę przed wypłynięciem), a zjad z promu trwa 15 min
+* Prom płynie 2,5h, kierowca ma zapewnione miejsce do spania
+* Po dojechaniu na miejsce odbywa się rozładunek, który trwa 2h 15min
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy dla kursu tam i z powrotem.
+Etap 2: Sporządzić szczegółowy harmonogram przejazdu na trasie Racibórz - Malmo, w taki sposób, aby kierowca dojechał do miejsca rozładunku i wykonał rozładunek, uwzględniając podane założenia i przepisy (jazda, inna praca, przerwy, odpoczynki, czas dyspozycji).
+Etap 3: Zaplanować rozpoczęcie kursu powrotnego ze wskazaniem, o której godzinie kierowca może taki kurs rozpocząć.
+Etap 4: Ustalić, ile pełnych kursów (Racibórz-Malmo-Racibórz) kierowca może wykonać w obecnym tygodniu. 
+________________
+Zadanie 11 - odpowiedź
+Komentarz: Należy przede wszystkim zwrócić uwagę na to, że jest to zadanie, w którym odpoczynek nie odbywa się na promie. Oznacza to, że czas kierowcy podczas dyspozycji promowej traktujemy jako okres dyspozycji, ponieważ kierowca towarzyszy pojazdowi transportowanemu promem. Trzeba ten czas szczególnie zaznaczyć na planie, żeby egzaminator był pewny, że znamy przepisy. Jak to zrobić? Można narysować osobną kolumnę (np. po odpoczynku) o nazwie “Dyspozycja” lub zaznaczyć to jak w przykładzie rozwiązania zadania poniżej:
+
+
+Krok 1: łączny czas jazdy tam i z powrotem
+Racibórz - Gdynia (600 km ÷ 60 km/h) = 10 h,
+Ystad - Malmo (560 km ÷ 80 km/h) = 7 h,
+Łączny czas jazdy w jedną strone = 17 h
+Łączny czas jazdy tam i z powrotem = 17 h x 2 = 34 h
+
+
+Krok 2: plan realizacji przewozu
+
+
+  
+
+Krok 3: Kierowca zakończył rozładunek w Malmo o 18:45 - oznacza to, że w tym dniu pracował od 05:00-18:45 (13 godz. 45 min.). To znaczy, że nie może wziąć 11-godzinnego odpoczynku regularnego, bo nie starczy mu doby. W takim wypadku kierowca musi wziąć 9-godzinny odpoczynek skrócony. Wg planu (1 godz. i 15 min do odpoczynku skróconego) powrót już może rozpocząć o 18:45. 
+
+
+Komentarz: Powyższy opis w "Krok 3" nie musi być aż tak rozbudowany na samym egzaminie, aczkolwiek warto wykazać się wiedzą i napisać więcej niż mniej :)
+
+
+Krok 4: Ilość pełnych kursów (Racibórz - Malmo - Racibórz) w obecnym tygodniu
+Ilość godzin jazdy wykorzystane w poprzednim tygodniu: 50h
+Ilość godzin jazdy, które zostały w obecnym tygodniu: 90h - 50h = 40h
+Łączny czas jazdy tam i z powrotem to: 34h
+Ilość możliwych pełnych kursów: 40h ÷ 34h = 1,18 - 1 pełny kurs
+
+
+Odp. Kierowca w obecnym tygodniu może wykonać jeszcze 1 pełny kurs.
+
+
+________________

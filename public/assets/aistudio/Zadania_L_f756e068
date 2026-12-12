@@ -1,0 +1,532 @@
+﻿Zadanie 1 
+Jesteś właścicielem przedsiębiorstwa transportowego POLTRANS, które otrzymało kontrakt na przewóz komponentów elektronicznych dla dużego producenta sprzętu AGD. Umowa obowiązuje przez 4 lata, a zlecenia są stałe i wysokie. Obecna flota nie wystarcza do realizacji całości zamówień, a wynajem pojazdów z zewnątrz okazał się zbyt kosztowny. W związku z tym planujesz wziąć w leasing 4 nowe samochody ciężarowe oraz zatrudnić 4 kierowców.
+
+
+Przy obliczeniach należy przyjąć następujące dane i założenia: 
+Koszty wstępne
+* cena jednego pojazdu (ciągnik + naczepa, 24 tony) → 480 000 zł
+* opłata wstępna za leasing → 12% wartości pojazdu
+* przygotowanie i rejestracja licencji → 1 200 zł na pojazd
+* koszt rekrutacji i szkolenia jednego kierowcy → 600 zł
+
+
+Koszty eksploatacyjne
+* płace z narzutami dla jednego kierowcy → 3 500 zł
+* płace z narzutami dla pozostałej administracji → 18 000 zł
+* ubezpieczenie majątku i OC firmy → 1 200 zł
+* stałe koszty administracyjno-biurowe → 2 400 zł za pojazd
+* rata leasingowa za jeden pojazd → 10 500 zł
+* eksploatacja techniczna (naprawy, przeglądy, opony) → 0,12 zł/tkm
+* inne koszty bieżące (np. opłaty drogowe, telematyka, parkingi) → 2 400 zł
+
+
+Pozostałe dane
+* średnia wydajność jednego pojazdu → 9 000 tkm dziennie
+* liczba dni roboczych w roku → 210 dni
+* stawka za usługę transportową → 0,42 zł/tkm
+* podatek dochodowy → 28%
+
+
+Oblicz:
+Etap 1: Koszty całkowite poniesione w pierwszym roku działalności (z uwzględnieniem kosztów wstępnych i eksploatacyjnych) i przychody uzyskane w pierwszym roku.
+Etap 2: Zysk netto lub stratę w pierwszym roku oraz oceń, czy inwestycja leasingowa jest korzystna finansowo dla przedsiębiorstwa. 
+________________
+Zadanie 1 - odpowiedzi
+Krok 1: Koszty wstępne
+Opłata wstępna: 480 000 × 12% × 4 = 230 400,00 zł
+Komentarz: 12% wartości pojazdu za każdy z 4 pojazdów.
+
+
+Licencje/rejestracje: 1 200 × 4 = 4 800,00 zł
+Rekrutacja/szkolenie kierowców: 600 × 4 = 2 400,00 zł
+
+
+Suma kosztów wstępnych = 230 400,00 + 4 800,00 + 2 400,00 = 237 600,00 zł
+
+
+Krok 2: Koszty eksploatacyjne
+Płace kierowców: 3 500 × 4 × 12 = 168 000,00 zł
+Administracja: 18 000 × 12 = 216 000,00 zł
+Ubezpieczenia majątku/OC firmy: 1 200 × 12 = 14 400,00 zł
+Koszty stałe „za pojazd”: 2 400 × 4 × 12 = 115 200,00 zł
+Raty leasingowe: 10 500 × 4 × 12 = 504 000,00 zł
+Inne koszty: 2 400 × 12 = 28 800,00 zł
+Eksploatacja techniczna (tkm): (9 000 × 210 × 4) × 0,12 = 907 200,00 zł
+
+
+Suma kosztów eksploatacyjnych (rok) = 168 000 + 216 000 + 14 400 + 115 200 + 504 000 + 28 800 + 907 200 = 1 953 600,00 zł
+
+
+Krok 3: Koszty całkowite
+Koszty wstępne + eksploatacyjne = 237 600,00 + 1 953 600,00 = 2 191 200,00 zł
+Komentarz: pełny koszt roku 1, w tym uruchomienie i bieżące koszty.
+
+
+Krok 4: Przychody w pierwszym roku
+Produkcja tkm (rocznie): 9 000 × 210 × 4 = 7 560 000 tkm
+Komentarz: dzienna wydajność × dni robocze × liczba pojazdów.
+
+
+Przychody: 7 560 000 × 0,42 = 3 175 200,00 zł
+Komentarz: stawka 0,42 zł za 1 tkm.
+
+
+Krok 5: Zysk lub strata netto w pierwszym roku
+Zysk brutto = Przychody − Koszty całkowite = 3 175 200,00 − 2 191 200,00 = 984 000,00 zł
+Komentarz: wynik przed podatkiem.
+
+
+Podatek dochodowy 28% = 984 000,00 × 28% = 275 520,00 zł
+Komentarz: podatek liczony od dodatniego wyniku brutto.
+
+
+Zysk netto = 984 000,00 − 275 520,00 = 708 480,00 zł
+
+
+Etap 1: Koszty całkowite wynoszą 2 191 200,00 zł. Przychody całkowite w pierwszym roku wyniosły 3 175 200,00 zł. 
+Etap 2: Ponieważ zysk netto w roku 1 wynosi 708 480,00 zł, inwestycja jest finansowo korzystna w pierwszym roku realizacji kontraktu. Marża po opodatkowaniu jest wysoka, a przychody znacząco przewyższają koszty wstępne i roczne koszty eksploatacyjne. W przyszłych latach zysk będzie znacznie większy, bo nie będzie już kosztów wstępnych. 
+________________
+Zadanie 2 
+Jesteś właścicielem przedsiębiorstwa transportowego XEROX, które otrzymało kontrakt na przewóz komponentów elektronicznych dla dużego producenta telewizorów. Umowa obowiązuje przez 3 lata, a zlecenia są stałe i wysokie. Obecna flota nie wystarcza do realizacji całości zamówień, a wynajem pojazdów z zewnątrz okazał się zbyt kosztowny. W związku z tym planuje Pan/Pani wziąć w leasing 5 nowych samochodów ciężarowych oraz zatrudnić 5 kierowców. 
+Koszty wstępne inwestycji (jednorazowe)
+* cena jednego pojazdu (ciągnik + naczepa, 24 t) → 510 000 zł
+* opłata wstępna za leasing → 11% wartości pojazdu
+* przygotowanie/rejestracja/licencja → 1 500 zł na pojazd
+* rekrutacja i szkolenie jednego kierowcy → 750 zł
+
+
+Koszty eksploatacyjne (miesięczne)
+* płace z narzutami dla jednego kierowcy → 3 800 zł
+* płace z narzutami dla administracji → 19 500 zł
+* ubezpieczenie majątku i OC firmy → 1 350 zł
+* stałe koszty „za pojazd” → 2 700 zł/pojazd
+* rata leasingowa → 11 200 zł/pojazd
+* eksploatacja techniczna → 0,14 zł/tkm
+* inne koszty bieżące → 2 100 zł
+
+
+Pozostałe dane
+* średnia wydajność jednego pojazdu → 8 500 tkm dziennie
+* liczba dni roboczych w roku → 220 dni
+* stawka za usługę transportową → 0,45 zł/tkm
+* podatek dochodowy → 27%
+
+
+Oblicz:
+Etap 1: Koszty całkowite poniesione w pierwszym roku oraz przychody uzyskane w pierwszym roku.
+Etap 2: Zysk netto lub stratę uzyskane w pierwszym roku oraz oceń, czy inwestycja jest dla firmy korzystna. 
+________________
+Zadanie 2 - odpowiedzi
+Krok 1: Koszty wstępne
+opłata wstępna = 510 000 × 11% × 5 = 280 500,00 zł
+Komentarz: 11% wartości pojazdu dla 5 sztuk.
+
+
+licencje/rejestracje = 1 500 × 5 = 7 500,00 zł
+rekrutacja i szkolenie = 750 × 5 = 3 750,00 zł
+Suma kosztów wstępnych = 280 500,00 + 7 500,00 + 3 750,00 = 291 750,00 zł
+
+
+Krok 2: Koszty eksploatacyjne
+płace kierowców = 3 800 × 5 × 12 = 228 000,00 zł
+administracja = 19 500 × 12 = 234 000,00 zł
+ubezpieczenia = 1 350 × 12 = 16 200,00 zł
+koszty stałe „za pojazd” = 2 700 × 5 × 12 = 162 000,00 zł
+rata leasingowa = 11 200 × 5 × 12 = 672 000,00 zł
+inne koszty = 2 100 × 12 = 25 200,00 zł
+
+
+eksploatacja techniczna (tkm) = (8 500 × 220 × 5) × 0,14 = 1 309 000,00 zł
+Komentarz: 8 500 tkm/dzień × 220 dni × 5 pojazdów × 0,14 zł/tkm.
+
+
+Suma kosztów eksploatacyjnych (rok) =
+228 000,00 + 234 000,00 + 16 200,00 + 162 000,00 + 672 000,00 + 25 200,00 + 1 309 000,00 = 2 646 400,00 zł
+
+
+Krok 3: Koszty całkowite
+Koszty całkowite roku 1 = koszty wstępne + eksploatacyjne = 291 750,00 + 2 646 400,00 = 2 938 150,00 zł
+
+
+Krok 4: Przychody w pierwszym roku
+produkcja tkm (rocznie) = 8 500 × 220 × 5 = 9 350 000 tkm
+Komentarz: dzienna wydajność × dni robocze × liczba pojazdów.
+
+
+przychody = 9 350 000 × 0,45 = 4 207 500,00 zł
+
+
+Krok 5: Zysk netto/strata w pierwszym roku
+zysk brutto = przychody − koszty całkowite =
+4 207 500,00 − 2 938 150,00 = 1 269 350,00 zł
+
+
+podatek dochodowy 27% = 1 269 350,00 × 27% = 342 724,50 zł ≈ 342 725 zł (zaokrąglamy do pełnej kwoty podatek)
+
+
+zysk netto = 1 269 350,00 − 342 724,50 = 926 625,00 zł
+
+
+Etap 1: Koszty całkowite wynoszą 2 938 150,00 zł. Przychody całkowite w pierwszym roku wyniosły 4 207 500,00 zł. 
+Etap 2: W pierwszym roku projekt generuje dodatni zysk netto 926 625,00 zł, więc inwestycja leasingowa jest finansowo korzystna. Przychody znacząco przewyższają łączne koszty (wstępne + roczne eksploatacyjne), co potwierdza opłacalność przedsięwzięcia. W przyszłych latach zysk będzie znacznie większy, bo nie będzie już kosztów wstępnych.
+
+
+________________
+
+
+Zadanie 3 
+Jest Pan/Pani właścicielem przedsiębiorstwa transportowego LOGI-MAX, które podpisało kontrakt na przewóz komponentów elektronicznych. Umowa obowiązuje 3 lata. Obecna flota nie wystarcza, a długoterminowy wynajem zewnętrzny jest nieopłacalny. Plan: leasing 6 zestawów ciężarowych oraz zatrudnienie 6 kierowców.
+
+
+Koszty wstępne:
+* cena jednego zestawu (ciągnik + naczepa, 24 t) → 520 000 zł
+* opłata wstępna za leasing → 8% wartości pojazdu
+* licencja/rejestracja → 1 400 zł na pojazd
+* rekrutacja i szkolenie kierowcy → 700 zł na kierowcę
+
+
+Koszty eksploatacyjne:
+* płace z narzutami – kierowca → 4 100 zł / kierowcę
+* płace z narzutami – administracja → 22 000 zł
+* ubezpieczenia majątku/OC firmy → 1 600 zł
+* koszty stałe „za pojazd” → 3 000 zł / pojazd
+* rata leasingowa → 12 500 zł / pojazd
+* eksploatacja techniczna → 0,13 zł/tkm (rok 1), 0,24 zł/tkm (rok 2 i 3)
+* inne koszty → 2 300 zł
+
+
+Pozostałe dane:
+* wydajność jednego pojazdu → 8 800 tkm/dzień
+* dni robocze w roku → rok 1 – 220 dni, rok 2 i 3 – 210 dni
+* cena za usługę → rok 1 – 0,44 zł/tkm, rok 2 i 3 – 0,28 zł/tkm
+* podatek dochodowy → 26%
+Oblicz:
+Etap 1: Koszty całkowite oraz przychód w 1 roku
+Etap 2: Zysk netto/stratę w roku 1 oraz wynik netto w roku 2. Oprócz tego oceń opłacalność inwestycji
+________________
+
+
+Zadanie 3 - odpowiedzi
+Krok 1: Koszty wstępne
+opłata wstępna: 520 000 × 8% × 6 = 249 600,00 zł
+Komentarz: 8% za każdy z 6 pojazdów.
+
+
+licencje/rejestracje: 1 400 × 6 = 8 400,00 zł
+rekrutacja i szkolenia: 700 × 6 = 4 200,00 zł
+Suma kosztów wstępnych: 249 600,00 + 8 400,00 + 4 200,00 = 262 200,00 zł
+
+
+Krok 2: Koszty eksploatacyjne rok 1
+płace kierowców: 4 100 × 6 × 12 = 295 200,00 zł
+administracja: 22 000 × 12 = 264 000,00 zł
+ubezpieczenia: 1 600 × 12 = 19 200,00 zł
+koszty stałe „za pojazd”: 3 000 × 6 × 12 = 216 000,00 zł
+rata leasingowa: 12 500 × 6 × 12 = 900 000,00 zł
+inne koszty: 2 300 × 12 = 27 600,00 zł
+eksploatacja techniczna (tkm): (8 800 × 220 × 6) × 0,13 = 1 510 080,00 zł
+
+
+Suma kosztów eksploatacyjnych: 295 200 + 264 000 + 19 200 + 216 000 + 900 000 + 27 600 + 1 510 080 = 3 232 080,00 zł
+
+
+Krok 3: Koszty całkowite i przychody w 1 roku
+KC: 262 200,00 + 3 232 080,00 = 3 494 280,00 zł
+P: tkm/rok: 8 800 × 220 × 6 = 11 616 000 tkm, 11 616 000 × 0,44 = 5 111 040,00 zł
+
+
+Etap 1: Koszty całkowite w 1 roku wynoszą 3 494 280,00 zł, a przychody w 1 roku wynoszą 5 111 040,00 zł.
+
+
+Krok 4: Zysk netto/strata w roku 1
+zysk brutto: 5 111 040,00 − 3 494 280,00 = 1 616 760,00 zł
+podatek 26%: 1 616 760,00 × 26% = 420 357,60 zł ≈ 420 358 zł
+zysk netto: 1 616 760,00 − 420 358,00 = 1 196 402,00 zł
+
+
+Krok 5: Wynik netto w roku 2
+dni 210, cena 0,28 zł/tkm, eksploatacja 0,24 zł/tkm. Pozostałe koszty miesięczne bez zmian.
+
+
+tkm/rok: 8 800 × 210 × 6 = 11 088 000 tkm
+przychody: 11 088 000 × 0,28 = 3 104 640,00 zł
+eksploatacja tkm: 11 088 000 × 0,24 = 2 661 120,00 zł
+
+
+koszty stałe/miesięczne (bez opłat wstępnych, bo to drugi rok): = 295 200 + 264 000 + 19 200 + 216 000 + 900 000 + 27 600 = 1 722 000,00 zł
+
+
+koszty całkowite: 1 722 000,00 + 2 661 120,00 = 4 383 120,00 zł
+zysk brutto: 3 104 640,00 − 4 383 120,00 = −1 278 480,00 zł
+podatek: 0,00 zł (strata)
+wynik netto rok 2: −1 278 480,00 zł
+
+
+(Uwaga: w roku 3 przy takich samych parametrach jak rok 2 wynik netto będzie identyczny: −1 278 480,00 zł.)
+
+
+Krok 6: Ocena opłacalności
+suma netto trzech lat inwestycji = rok 1 ( +1 196 402,40 ) + rok 2 ( −1 278 480,00 ) + rok 3 ( −1 278 480,00 ) = −1 360 557,60 zł
+
+
+Etap 2: Zysk w pierwszym roku wyniesie 1 196 402,40 zł, natomiast drugi rok i trzeci przyniesie stratę w każdym roku po -1 278 480,00 zł. Cała inwestycja w horyzoncie 3 lat jest nieopłacalna. Choć rok 1 przynosi wyraźny zysk, to lata 2-3 generują wysokie straty (spadek stawek i wzrost kosztu eksploatacji), co daje ujemny wynik łączny −1 360 557,60 zł.
+
+
+________________
+
+
+Zadanie 4 
+Jesteś właścicielem firmy transportowej NOVA-TRANS, która podpisała 3-letni kontrakt na przewóz komponentów. Aby zrealizować zlecenia, planujesz wziąć w leasing 4 zestawy ciężarowe i zatrudnić 4 kierowców.
+
+
+Koszty wstępne:
+* cena jednego zestawu (ciągnik + naczepa, 24 t) → 560 000 zł
+* opłata wstępna → 15% wartości pojazdu
+* licencja/rejestracja → 1 600 zł/pojazd
+* rekrutacja i szkolenie kierowcy → 650 zł/os.
+
+
+Koszty eksploatacyjne
+* płace z narzutami – kierowca → 4 200 zł/os.
+* płace z narzutami – administracja → 19 000 zł
+* ubezpieczenia majątku/OC firmy → 1 500 zł
+* koszty stałe „za pojazd” → 2 800 zł/pojazd
+* rata leasingowa → 12 200 zł/pojazd
+* inne koszty → 2 200 zł
+* eksploatacja techniczna → 0,11 zł/tkm (rok 1), 0,09 zł/tkm (rok 2–3)
+
+
+Pozostałe dane:
+* wydajność jednego pojazdu: 9 200 tkm/dzień
+* dni robocze: rok 1 – 205, rok 2 – 215, rok 3 – 225
+* stawka za usługę: rok 1 – 0,31 zł/tkm, rok 2 – 0,38 zł/tkm, rok 3 – 0,40 zł/tkm
+* podatek dochodowy: 25%
+
+
+Oblicz:
+Etap 1: Koszty całkowite, przychody i zysk netto/stratę w roku 1
+Etap 2: Wynik netto w roku 2 i w roku 3 oraz oceń opłacalność inwestycji
+________________
+
+
+Zadanie 4 - odpowiedzi
+Krok 1: Koszty wstępne w roku 1
+Opłata wstępna: 560 000 × 15% × 4 = 336 000,00 zł
+Licencje/rejestracje: 1 600 × 4 = 6 400,00 zł
+Rekrutacja/szkolenia: 650 × 4 = 2 600,00 zł
+Suma kosztów wstępnych = 336 000,00 + 6 400,00 + 2 600,00 = 345 000,00 zł
+
+
+Krok 2: Koszty eksploatacyjne w roku 1
+Płace kierowców: 4 200 × 4 × 12 = 201 600,00 zł
+Administracja: 19 000 × 12 = 228 000,00 zł
+Ubezpieczenia: 1 500 × 12 = 18 000,00 zł
+Koszty stałe „za pojazd”: 2 800 × 4 × 12 = 134 400,00 zł
+Raty leasingowe: 12 200 × 4 × 12 = 585 600,00 zł
+Inne koszty: 2 200 × 12 = 26 400,00 zł
+
+
+Eksploatacja techniczna (tkm):
+– tkm/rok (rok 1) = 9 200 × 205 × 4 = 7 544 000 tkm
+– koszt zmienny = 7 544 000 × 0,11 = 829 840,00 zł
+
+
+Suma kosztów eksploatacyjnych (rok 1) =
+201 600 + 228 000 + 18 000 + 134 400 + 585 600 + 26 400 + 829 840 = 2 023 840,00 zł
+
+
+Koszty całkowite – rok 1 = koszty wstępne + eksploatacyjne = 345 000,00 + 2 023 840,00 = 2 368 840,00 zł
+
+
+Krok 3: Przychody i zysk netto/strata w roku 1
+Przychody = tkm/rok × stawka = 7 544 000 × 0,31 = 2 338 640,00 zł
+Komentarz: stawka za 1 tkm w roku 1 to 0,31 zł.
+
+
+Zysk brutto = 2 338 640,00 − 2 368 840,00 = −30 200,00 zł
+Komentarz: niewielka strata brutto w pierwszym roku, głównie z powodu kosztów wstępnych.
+
+
+Podatek dochodowy (25% od zysku dodatniego) = 0,00 zł
+Wynik netto rok 1 = −30 200,00 zł
+
+
+Etap 1: Koszty calkowitę wyniosą 2 368 840,00 zł, przychody wyniosą 2 338 640,00 zł, a w pierwszym roku firma zanotuje stratę w wysokości 30 200,00 zł.
+
+
+Krok 4: Wynik netto w roku 2 i w roku 3
+Rok 2
+– tkm/rok: 9 200 × 215 × 4 = 7 912 000 tkm
+– przychody: 7 912 000 × 0,38 = 3 006 560,00 zł
+– koszty zmienne (0,09 zł/tkm): 7 912 000 × 0,09 = 712 080,00 zł
+– koszty stałe/miesięczne (bez kosztów wstępnych; jak w r.1 bez pozycji tkm):
+201 600 + 228 000 + 18 000 + 134 400 + 585 600 + 26 400 = 1 194 000,00 zł
+– koszty całkowite  = 1 194 000,00 + 712 080,00 = 1 906 080,00 zł
+– zysk brutto  = 3 006 560,00 − 1 906 080,00 = 1 100 480,00 zł
+– podatek 25% = 275 120,00 zł
+– wynik netto  = 1 100 480,00 − 275 120,00 = 825 360,00 zł
+
+
+Rok 3
+– tkm/rok: 9 200 × 225 × 4 = 8 280 000 tkm
+– przychody: 8 280 000 × 0,40 = 3 312 000,00 zł
+– koszty zmienne (0,09 zł/tkm): 8 280 000 × 0,09 = 745 200,00 zł
+– koszty stałe/miesięczne: 1 194 000,00 zł (jak wyżej)
+– koszty całkowite  = 1 194 000,00 + 745 200,00 = 1 939 200,00 zł
+– zysk brutto  = 3 312 000,00 − 1 939 200,00 = 1 372 800,00 zł
+– podatek 25% = 343 200,00 zł
+– wynik netto  = 1 372 800,00 − 343 200,00 = 1 029 600,00 zł
+
+
+Krok 5: Ocena inwestycji
+Suma 3-letnia = (−30 200,00) + 825 360,00 + 1 029 600,00 = 1 824 760,00 zł
+Komentarz: roczna strata początkowa jest niewielka i zostaje z nawiązką odrobiona w latach 2–3.
+
+
+Etap 2: Wynik netto w roku drugim wyniesie 825 360,00 zł, natomiast w roku trzecim 1 029 600,00 zł. Cała inwestycja w horyzoncie trzyletnim jest opłacalna pomimo małej straty w pierwszym roku. Łączy zysk netto wyniesie 1 824 760,00 zł.
+________________
+
+
+Zadanie 11 
+Jest Pan/i właścicielem rozwijającego się przedsiębiorstwa przewozowego, mającego podpisaną umowę ze spedytorem na przewóz ładunków masowych na okres czterech lat. Przedsiębiorstwo posiada na własność 1 samochód ciężarowy z nadwoziem typu „plandeka” i zatrudnia 1 kierowcę. Niestety moce przewozowe firmy są zbyt niskie, aby zrealizować miesięczne zamówienia w całości. W związku z tym należy podjąć decyzję o leasingu 2 zestawów pojazdów do przewozu ładunków masowych oraz o zatrudnieniu dodatkowo 3 kierowców.
+
+
+Koszty wstępne:
+* cena jednego zestawu (ciągnik + naczepa 24 t): 680 000 zł,
+* opłata wstępna na leasing: 14% wartości zestawu,
+* opłata za wpis z licencji: 880 zł za pojazd,
+* koszty zatrudnienia kierowcy: 950 zł za kierowcę.
+
+
+Koszty eksploatacyjne:
+* płace kierowców z narzutami: 7 200 zł / kierowcę,
+* płace pozostałych pracowników: 14 000 zł,
+* ubezpieczenia ludzi i majątku: 1 100 zł,
+* koszt stały (bez opłat leasingowych): 3 000 zł / pojazd,
+* raty leasingowe z odsetkami: 14 000 zł / pojazd,
+* inne koszty: 3 400 zł,
+* koszty zależne od pracy przewozowej: dla jednego pojazdu 5,50 zł/km, dla dwóch pozostałych 6,50 zł/km.
+
+
+Pozostałe dane:
+* Podatek dochodowy: 40%.
+* Średnia miesięczna wydajność: jeden pojazd 13 000 km, dwa pozostałe po 9 500 km.
+
+
+Oblicz:
+Etap 1: Koszty wstępne inwestycji i koszty eksploatacyjne przedsiębiorstwa w pierwszym roku.
+Etap 2: Średnią cenę (zł/km) dla wszystkich pojazdów, która gwarantuje 12% nadwyżki przychodu względem kosztów poprzedniego roku. Następnie policzyć przychód w drugim roku gwarantujący 10% nadwyżkę wyłącznie względem kosztów drugiego roku, wyznaczyć zysk netto/stratę w kolejnym roku i ocenić, czy inwestycja jest korzystna.
+
+
+________________
+
+
+Zadanie 11 - odpowiedź
+
+
+Krok 1: Koszty całkowite
+Opłata wstępna: 680 000 × 14% × 2 = 190 400 zł
+Licencje/rejestracje: 880 × 2 = 1 760 zł
+Rekrutacja kierowców: 950 × 3 = 2 850 zł
+Suma kosztów wstępnych = 195 010 zł
+Płace kierowców: 7 200 × 4 × 12 = 345 600 zł
+Płace pozostałych pracowników: 14 000 × 12 = 168 000 zł
+Ubezpieczenia ludzi i majątku: 1 100 × 12 = 13 200 zł
+Koszty stałe „za pojazd”: 3 000 × 3 × 12 = 108 000 zł
+Raty leasingowe: 14 000 × 2 × 12 = 336 000 zł
+Inne koszty: 3 400 × 12 = 40 800 zł
+Roczna praca przewozowa: (13 000 + 9 500 + 9 500) × 12 = 384 000 km
+Koszt zmienny: (13 000 × 5,50 × 12) + (9 500 × 6,50 × 2 × 12) = 2 340 000 zł
+Suma kosztów eksploatacyjnych = 3 351 600 zł
+
+
+Koszty całkowite: 195 010 + 3 351 600 = 3 546 610 zł
+
+
+Krok 2: Średnia cena za km przy 12% nadwyżki
+Koszty całkowite poprzedniego roku = 3 546 610 zł
+Wymagany przychód: 3 546 610 × 1,12 = 3 972 203,20 zł
+Średnia cena: 3 972 203,20 ÷ 384 000 = 10,34 zł/km
+
+
+Krok 3: Przychód w drugim roku przy 10% nadwyżki
+Koszty eksploatacyjne drugiego roku = 3 351 600 zł
+Wymagany przychód: 3 351 600 × 1,1 = 3 686 760 zł
+Dochód brutto: 3 686 760 − 3 351 600 = 335 160 zł
+Podatek dochodowy (40%): 335 160 × 40% = 134 064 zł
+Zysk netto: 335 160 − 134 064 = 201 096 zł
+
+
+Krok 4: Ocena opłacalności
+W drugim roku wymagany przychód wynosi 3 686 760 zł, co zapewnia 10% nadwyżki względem kosztów eksploatacyjnych drugiego roku. Zysk netto wynosi 201 096 zł. Inwestycję można uznać za korzystną przy założonych parametrach, ponieważ przedsiębiorstwo osiąga dodatni wynik finansowy.
+
+
+________________
+
+
+Zadanie 9 
+Jest Pan/Pani dyrektorem przedsiębiorstwa przewozowego FRESH-LINE, które podpisało 3-letni kontrakt na transport produktów farmaceutycznych wymagających kontrolowanej temperatury. Aktualna flota nie pokrywa pełnego zapotrzebowania, a długoterminowy wynajem pojazdów zewnętrznych okazał się nieopłacalny. W związku z tym należy rozważyć leasing 2 nowych zestawów izotermicznych (ciągnik + naczepa, 22 t) oraz zatrudnienie 3 kierowców.
+
+
+Koszty wstępne:
+* cena jednego zestawu → 780 000 zł
+* opłata wstępna za leasing → 12% wartości pojazdu
+* zmiana licencji/rejestracja → 600 zł/pojazd
+* koszty rekrutacji i szkolenia → 900 zł/kierowcę
+
+
+Koszty eksploatacyjne:
+* płace kierowców z narzutami →3 800 zł/kierowcę
+* płace pozostałych pracowników z narzutami → 6 500 zł
+* ubezpieczenie ludzi i majątku → 1 200 zł
+* koszty stałe „za pojazd” → 2 300 zł/pojazd
+* koszty zależne od pracy przewozowe → 0,17 zł/tkm
+* raty leasingowe z odsetkami → 13 800 zł/pojazd
+* inne koszty bieżące → 1 800 zł/mies.
+
+
+Pozostałe dane:
+* podatek dochodowy (CIT) → 20%
+* planowana wydajność jednego pojazdu → 8 600 tkm/dzień
+* cena za realizację usługi → 0,55 zł/tkm
+* liczba dni pracy pojazdu w roku → 180
+
+
+Oblicz:
+Etap 1: Koszty całkowite, przychody, zysk netto/stratę poniesione w pierwszym roku.
+Etap 2: Ocenić, czy inwestycja jest dla firmy korzystna.
+________________
+
+
+Zadanie 9 - odpowiedzi
+Krok 1: Koszty całkowite
+Opłata wstępna: 780 000 × 12% × 2 = 187 200,00 zł
+Licencje/rejestracje: 600 × 2 = 1 200,00 zł
+Rekrutacja i szkolenia: 900 × 3 = 2 700,00 zł
+Suma kosztów wstępnych = 191 100,00 zł
+
+
+Płace kierowców: 3 800 × 3 × 12 = 136 800,00 zł
+Płace administracji: 6 500 × 12 = 78 000,00 zł
+Ubezpieczenia: 1 200 × 12 = 14 400,00 zł
+Koszty stałe „za pojazd”: 2 300 × 2 × 12 = 55 200,00 zł
+Raty leasingowe: 13 800 × 2 × 12 = 331 200,00 zł
+Inne koszty: 1 800 × 12 = 21 600,00 zł
+Roczna produkcja tkm: 8 600 × 180 × 2 = 3 096 000 tkm
+Koszt zmienny: 3 096 000 × 0,17 = 526 320,00 zł
+Suma kosztów eksploatacyjnych = 1 163 520,00 zł
+
+
+Koszty całkowite:
+191 100,00 + 1 163 520,00 = 1 354 620,00 zł
+
+
+Krok 2: Przychody, zysk netto/strata 
+Cena 0,55 zł/tkm × 3 096 000 tkm = 1 702 800,00 zł
+Dochód brutto: 1 702 800,00 − 1 354 620,00 = 348 180,00 zł
+Podatek dochodowy (20%): 348 180,00 × 20% = 69 636,00 zł
+Zysk netto: 348 180,00 − 69 636,00 = 278 544,00 zł
+
+
+Krok 3: Ocena opłacalności
+W roku 1 przychody przewyższają koszty całkowite, a zysk netto = 278 544,00 zł, więc inwestycja jest korzystna w pierwszym roku przy założonych parametrach.

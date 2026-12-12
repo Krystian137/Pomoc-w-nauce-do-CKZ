@@ -1,0 +1,220 @@
+﻿Zadanie 1
+Jest Pan/i osobą odpowiedzialną za organizację przewozów drogowych rzeczy w firmie transportowej BalticTrans. Firma realizuje zlecenie polegające na regularnym transporcie sprzętu elektronicznego z Gdańska (Polska) do Monachium (Niemcy). Przewóz wykonuje jeden kierowca, samochodem ciężarowym o DMC powyżej 3,5 tony. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* pora nocna obowiązuje od 02:00 do 06:00,
+* w tygodniu poprzedzającym wyjazd kierowca wykorzystał 48 godzin jazdy,
+* kierowca wykonuje formalności związane z przewozem przed wyjazdem – 1,5 godziny pracy innej,
+* Kierowca rozpoczyna pracę z Gdańska w poniedziałek o godz. 06:00,
+* odległość Gdańsk – Monachium: 1 030 km,
+* kierowca pokonuje trasę: w Polsce: 630 km ze średnią prędkością 70 km/h, w Niemczech: 400 km ze średnią prędkością 80 km/h,
+* w Poznaniu (po 350 km) kierowca wykonuje załadunek częściowy (1 h pod nadzorem),
+* pierwszy dzienny odpoczynek ma być regularny (11 h),
+* w Monachium magazyn przyjmuje całodobowo; rozładunek i ponowny załadunek (pod nadzorem) trwa 1,5 godziny,
+* powrót odbywa się tą samą trasą, bez postoju w Poznaniu.
+
+
+Należy: 
+Etap 1: Obliczyć łączny czas jazdy z Gdańska do Monachium.
+Etap 2: Opracować szczegółowy plan realizacji przewozu Gdańsk – Monachium, tak żeby kierowca jak najszybciej dotarł do Monachium.
+Etap 3: Opracować harmonogram powrotu z Monachium do Gdańska w taki sposób, aby kierowca w możliwie najkrótszym czasie wrócił do bazy.
+Etap 4: Ustal, ile pełnych kursów (tam i z powrotem) kierowca może wykonać w ciągu dwóch kolejnych tygodni, przy zachowaniu limitu 90 godzin jazdy. 
+________________
+Zad 1 odpowiedzi 
+Krok 1: łączny czas jazdy z Gdańska do Monachium.
+Czas jazdy po Polsce: 630 km ÷ 70 km/h = 9h
+Czas jazdy po Niemczech: 400 km ÷ 80 km/h = 5 h
+
+
+Łączny czas jazdy = 14 h
+
+
+Krok 2: plan realizacji przewozu Gdańsk - Monachium
+
+
+  
+
+Krok 3: plan powrotu Monachium - Gdańsk
+
+
+  
+
+
+
+Krok 4: Ustal, ile pełnych kursów (tam i z powrotem) kierowca może wykonać w ciągu dwóch kolejnych tygodni, przy zachowaniu limitu 90 godzin jazdy.
+
+
+Pełny kurs = 14,0h x 2 - 28h
+Dopuszczalny czas jazdy w ciągu kolejnych dwóch tygodni: 90h
+
+
+Ilość kursów: 90h ÷ 28h = 3.21 = 3 pełne kursy
+
+
+Odp Kierowca jest w stanie w ciągu kolejnych dwóch tygodni zrobić 3 pełne kursy. 
+________________
+Zadanie 2 
+Jesteś dyspozytorem w firmie EuroLine. Firma realizuje stałe przewozy z Krakowa (PL) do Antwerpii (BE). Przewóz wykonuje jeden kierowca pojazdem powyżej 3,5 t DMC. Rozwiąż zgodnie z WE 561/2006 i ustawą o czasie pracy kierowców.
+
+
+Założenia:
+* Pora nocna w firmie: 00:00–04:00.
+* W tygodniu poprzedzającym wyjazd kierowca wykorzystał 36h jazdy.
+* Przed wyjazdem formalności w bazie: 1,0h (inna praca).
+* Kierowca rozpoczyna pracę z Krakowa: poniedziałek 06:00.
+* Trasa i prędkości: Polska - 420 km przy 60 km/h, Niemcy - 320 km przy 80 km/h, Belgia - 80 km przy 80 km/h
+* Po 240 km (4,0h) w Wrocławiu – załadunek częściowy 1,0h pod nadzorem kierowcy.
+* Pierwszy odpoczynek dzienny: regularny 11,0h.
+* W Antwerpii rozładunek + ponowny załadunek pod nadzorem: 1,5h.
+* Powrót tą samą trasą (bez postoju we Wrocławiu).
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy Kraków → Antwerpia.
+Etap 2: Opracować plan przejazdu Kraków – Antwerpia w możliwie najkrótszym czasie zgodnie z przepisami.
+Etap 3: Opracować plan powrotu Antwerpia – Kraków w możliwie najkrótszym czasie zgodnie z przepisami.
+Etap 4: Ustalić, ile pełnych kursów (tam+z powrotem) kierowca wykona w następnym tygodniu i w ciągu dwóch kolejnych tygodni (limit 90h), jeśli w tygodniu poprzednim zużył 36h jazdy.
+________________
+
+
+Zadanie 2 - odpowiedź 
+Krok 1: łączny czas jazdy
+PL 7,0h + DE 4,0h + BE 1,0h = 12,0h
+
+
+Krok 2: plan realizacji przewozu KRK → ANTW
+  
+
+Krok 3: plan realizacji przewozu, powrót ANTW → KRK
+  
+
+Krok 4 : Ilość pełnych kursów (tam+z powrotem) kierowca wykona w następnym tygodniu i w ciągu dwóch kolejnych tygodni (limit 90h), jeśli w tygodniu poprzednim zużył 36h jazdy.
+
+
+* Jazda „tam” = 12,0h
+* Jazda „z powrotem” ≈ 12,0h
+* 1 kurs (Tam+Powrót) ≈ 24,0h jazdy
+* Dostępny limit w następnym tygodniu: 90 − 36 = 54h
+* 54h ÷ 24h = 2,25 → 2 pełne kursy w następnym tyg.
+* 90h ÷ 24h = 3,75 → 3 pełne kursy w ciągu dwóch kolejnych tyg.
+
+
+Etap 3: Kierowca w następnym tygodniu może wykonać 2 pełne kursy, a w ciągu następnych dwóch tygodni będzie mógł zrealizować trzy pełne kursy. 
+________________
+Zadanie 3
+Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Warszawy (PL) do Kopenhagi (DK). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* Pora nocna obowiązuje od 01:00 do 05:00.
+* Kierowca wykonuje przewóz samodzielnie.
+* W tygodniu poprzedzającym wyjazd wykorzystał 42 godziny jazdy.
+* Przed wyjazdem w bazie: 1,0 godzina innej pracy (formalności, przygotowanie pojazdu).
+* Kierowca rozpoczyna pracę z Warszawy: poniedziałek, godz. 06:00.
+* Trasa: Polska – 595 km (średnia prędkość 70 km/h), Niemcy – 400 km (średnia prędkość 80 km/h), Dania – 150 km (średnia prędkość 75 km/h)
+* Łączny dystans: 1 145 km.
+* Po 315 km (okolice Poznania) – załadunek częściowy 1 h (pod nadzorem).
+* W Lubece (DE 680km od Poznania) kierowca zatrzymuje się na 30 minut żeby sprawdzić, czy wszystko jest w porządku z ładunkiem.
+* Rozładunek w Kopenhadze trwa 1,5 h (pod nadzorem).
+* Pierwszy odpoczynek ma być regularny (11 h).
+* Powrót tą samą trasą, bez przystanku w Poznaniu.
+
+
+Należy:
+Etap 1: Obliczyć łączny czas jazdy Warszawa - Kopenhaga
+Etap 2: Opracować plan przejazdu Warszawa - Kopenhaga w możliwie najkrótszym czasie zgodnie z przepisami.
+Etap 3: Opracować plan powrotu Kopenhaga - Lubeka (prędkość: 75km/h) w możliwie najkrótszym czasie zgodnie z przepisami.
+Etap 4: Ustalić, ile pełnych kursów Warszawa - Kopenhaga (tam+z powrotem) kierowca wykona w następnym tygodniu (limit 90h), jeśli w tygodniu poprzednim zużył 42h jazdy. 
+________________
+Zadanie 3 - odpowiedź 
+Krok 1: łączny czas jazdy
+Polska - 595 km ÷ 70km/h = 8,5h
+Niemcy - 400 km ÷ 80km/h = 5h
+Dania - 150 km ÷ 75km/h = 2h
+
+
+Krok 2: Plan realizacji przewozu Warszawa – Kopenhaga
+
+
+  
+
+Krok 3: Plan realizacji powrotu Kopenhaga – Lubeka
+
+
+  
+
+Krok 4: Liczba kursów
+Cała trasa w dwie strony: 15,5h x 2 = 31h
+Kierowcy zostało: 90h - 42h = 48h
+Ilość kursów: 48h ÷ 31h = 1,55 - 1 pełny kurs
+
+
+Odp. Kierowca w następnym tygodniu będzie mógł wykonać 1 pełny kurs. 
+________________
+Zadanie 9 
+Jesteś osobą odpowiedzialną za organizację przewozów w firmie NorthCargo Logistics (siedziba: Białystok). Stały przewóz części przemysłowych z Białegostoku (PL) przez Hanower (DE) do Stuttgartu (DE). Powrót tą samą trasą. Obsada: jeden kierowca. Pora nocna w firmie: 00:00–04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.
+
+
+Dane i założenia:
+* W tygodniu poprzedzającym wyjazd kierowca wykorzystał 45 h jazdy.
+* Pierwszy odpoczynek dzienny – skrócony 9h; kolejne zgodne z przepisami.
+* Formalności przed wyjazdem: 1 h.
+* Wyjazd: poniedziałek 06:00.
+* Dystanse i prędkości:
+Białystok → Łódź: 300 km przy 60 km/h 
+Łódź → Stuttgart: 1200 km przy 80 km/h 
+* Operacje po drodze:
+Łódź (300 km): załadunek częściowy 2,5 h (bez nadzoru).
+Hanower (700 km przed Stuttgartem): czynności administracyjne 1 h + rozładunek częściowy 1,5 h (pod nadzorem).
+Stuttgart: czynności administracyjne 1h + rozładunek i pełny załadunek 3,5 h (pod nadzorem).
+* Powrót: tą samą trasą, bez postoju w Łodzi.
+
+
+Należy:
+Etap 1: Obliczyć czas jazdy z Białegostoku do Stuttgartu.
+Etap 2: Sporządzić szczegółowy harmonogram przejazdu na trasie Białystok – Stuttgart, w taki sposób, aby kierowca bez zbędnej zwłoki dojechał do miejsca rozładunku, uwzględniając podane założenia i przepisy (jazda, inna praca, przerwy, odpoczynki).
+Etap 3: Zaplanować godzinę rozładunku, załadunku i godzinę wyjazdu ze Stuttgartu.
+Etap 4: Ustalić, ile pełnych kursów (Białystok – Stuttgart – Białystok = 1 kurs) kierowca wykona w bieżącym tygodniu oraz czy może wykonać 4 kursy w ciągu kolejnych trzech tygodni. Odpowiedź należy uzasadnić.
+________________
+
+
+Zadanie 9 - odpowiedź
+Krok 1: łączny czas jazdy
+Białystok - Łódź: 300 km ÷ 60 km/h = 5h
+Łódź - Stuttgart: 1200 km ÷ 80 km/h = 15h
+Razem: 20 h - 1500 km
+
+
+Krok 2: Plan przewozu Białystok – Stuttgart
+  
+
+  
+
+
+
+Krok 3: Zaplanować godzinę rozładunku, załadunku i godzinę wyjazdu ze Stuttgartu.
+Czynności administracyjne (1h) 04:00 - 05:00
+Rozładunek i pełny załadunek (3,5h) 05:00 - 08:30
+Godzina wyjazdu 08:30
+
+
+Krok 4: ile kursów
+Jazda w jedną stronę: 20 h 
+Kurs tam + powrót: 40 h jazdy.
+Pozostałe godziny kierowcy w bieżacym tygodniu: 90 h - 45 h = 45 h
+
+
+Odp. W bieżącym tygodniu kierowca może wykonać jeden kurs. Nawet jakby miał do dyspozycji pełną liczbę godzin do wyjeżdżenia w tygodniu (56h) to i tak mógłby maksymalnie zrobić jeden kurs.
+
+
+W ciągu kolejnych trzech tygodni kierowca będzie mógł zrobić 90h (2 tyg) + 56h (za trzeci tydzień) = 146 h jazdy
+
+
+146 h ÷ 40h = 3,65 - 3 pełne kursy
+
+
+Odp. Kierowca nie będzie mógł w kolejnych trzech tygodniach wykonać 4 pełnych kursów.
+
+
+________________

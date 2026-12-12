@@ -1,0 +1,6 @@
+{
+  "name": "Trener CKZ — Nauka i Egzaminy",
+  "description": "Kompleksowa aplikacja do nauki na egzamin Certyfikatu Kompetencji Zawodowych (CKZ): lekcje dzienne, pełne materiały CKZ, zadania pisemne z kluczami odpowiedzi, pełne i losowe egzaminy testowe z wyjaśnieniami oraz system gamifikacji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

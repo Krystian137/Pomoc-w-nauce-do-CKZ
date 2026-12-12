@@ -1,0 +1,1743 @@
+[
+  {
+    "id": "task-cp-1",
+    "code": "CP-1",
+    "number": 1,
+    "title": "Zadanie 1 (CP)",
+    "subtitle": "Trasa Gdańsk – Monachium",
+    "category": "Czas pracy kierowców",
+    "categoryCode": "CP",
+    "statement": "Jest Pan/i osobą odpowiedzialną za organizację przewozów drogowych rzeczy w firmie transportowej BalticTrans. Firma realizuje zlecenie polegające na regularnym transporcie sprzętu elektronicznego z Gdańska (Polska) do Monachium (Niemcy). Przewóz wykonuje jeden kierowca, samochodem ciężarowym o DMC powyżej 3,5 tony. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* pora nocna obowiązuje od 02:00 do 06:00,\n* w tygodniu poprzedzającym wyjazd kierowca wykorzystał 48 godzin jazdy,\n* kierowca wykonuje formalności związane z przewozem przed wyjazdem – 1,5 godziny pracy innej,\n* Kierowca rozpoczyna pracę z Gdańska w poniedziałek o godz. 06:00,\n* odległość Gdańsk – Monachium: 1 030 km,\n* kierowca pokonuje trasę: w Polsce: 630 km ze średnią prędkością 70 km/h, w Niemczech: 400 km ze średnią prędkością 80 km/h,\n* w Poznaniu (po 350 km) kierowca wykonuje załadunek częściowy (1 h pod nadzorem),\n* pierwszy dzienny odpoczynek ma być regularny (11 h),\n* w Monachium magazyn przyjmuje całodobowo; rozładunek i ponowny załadunek (pod nadzorem) trwa 1,5 godziny,\n* powrót odbywa się tą samą trasą, bez postoju w Poznaniu.\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy z Gdańska do Monachium.\nEtap 2: Opracować szczegółowy plan realizacji przewozu Gdańsk – Monachium, tak żeby kierowca jak najszybciej dotarł do Monachium.\nEtap 3: Opracować harmonogram powrotu z Monachium do Gdańska w taki sposób, aby kierowca w możliwie najkrótszym czasie wrócił do bazy.\nEtap 4: Ustal, ile pełnych kursów (tam i z powrotem) kierowca może wykonać w ciągu dwóch kolejnych tygodni, przy zachowaniu limitu 90 godzin jazdy.",
+    "solution": "Krok 1: łączny czas jazdy z Gdańska do Monachium.\nCzas jazdy po Polsce: 630 km ÷ 70 km/h = 9h\nCzas jazdy po Niemczech: 400 km ÷ 80 km/h = 5 h\n\n\nŁączny czas jazdy = 14 h\n\n\nKrok 2: plan realizacji przewozu Gdańsk - Monachium\n\n\n\n\nKrok 3: plan powrotu Monachium - Gdańsk\n\n\n\n\n\n\nKrok 4: Ustal, ile pełnych kursów (tam i z powrotem) kierowca może wykonać w ciągu dwóch kolejnych tygodni, przy zachowaniu limitu 90 godzin jazdy.\n\n\nPełny kurs = 14,0h x 2 - 28h\nDopuszczalny czas jazdy w ciągu kolejnych dwóch tygodni: 90h\n\n\nIlość kursów: 90h ÷ 28h = 3.21 = 3 pełne kursy\n\n\nOdp Kierowca jest w stanie w ciągu kolejnych dwóch tygodni zrobić 3 pełne kursy.",
+    "highlights": [
+      "Odp Kierowca jest w stanie w ciągu kolejnych dwóch tygodni zrobić 3 pełne kursy."
+    ],
+    "scheduleTables": [
+      {
+        "id": "cp1-etap2",
+        "title": "Krok 2: Plan realizacji przewozu Gdańsk – Monachium",
+        "crewMode": "single",
+        "expectedDriveHours": 14.0,
+        "summaryNote": "Celowy odpoczynek 11h 45min do 06:00 we wtorek omija porę nocną (02:00–06:00), co pozwala na 10h jazdy we wtorek i szybszy powrót.",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "07:30",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Formalności przed wyjazdem (Gdańsk)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "07:30",
+            "end": "12:00",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "315 km (ciągła jazda 4,5h)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:00",
+            "end": "12:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:45",
+            "end": "13:15",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "35 km — dojazd do Poznania (razem 5h)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "13:15",
+            "end": "14:15",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Załadunek częściowy w Poznaniu (pod nadzorem)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "14:15",
+            "end": "18:15",
+            "duration": "4h",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy w poniedziałek"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "18:15",
+            "end": "06:00",
+            "duration": "11h 45m",
+            "activity": "Odpoczynek dzienny",
+            "note": "Regularny odpoczynek (min. 11h) + ominięcie pory nocnej"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:00",
+            "end": "10:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Ciągła jazda 4,5h"
+          },
+          {
+            "day": "Wtorek",
+            "start": "10:30",
+            "end": "11:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "11:15",
+            "end": "11:45",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Dojazd do Monachium (razem 14h jazdy)"
+          }
+        ]
+      },
+      {
+        "id": "cp1-etap3",
+        "title": "Krok 3: Plan powrotu Monachium – Gdańsk",
+        "crewMode": "single",
+        "expectedDriveHours": 14.0,
+        "summaryNote": "Powrót bez postoju w Poznaniu; dzięki ominięciu pory nocnej we wtorek kierowca jedzie 10h we wtorek i wraca do Gdańska w środę o 13:45.",
+        "rows": [
+          {
+            "day": "Wtorek",
+            "start": "11:45",
+            "end": "13:15",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Rozładunek i ponowny załadunek w Monachium"
+          },
+          {
+            "day": "Wtorek",
+            "start": "13:15",
+            "end": "17:15",
+            "duration": "4h",
+            "activity": "Jazda",
+            "note": "Jazda powrotna (ciągła 4,5h od 11:15, razem 9h we wtorek)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "17:15",
+            "end": "18:00",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa przed 10. godziną jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "18:00",
+            "end": "19:00",
+            "duration": "1h",
+            "activity": "Jazda",
+            "note": "Przedłużenie do 10h jazdy (razem 5h powrotu)"
+          },
+          {
+            "day": "Wtorek / Środa",
+            "start": "19:00",
+            "end": "04:00",
+            "duration": "9h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Skrócony odpoczynek dzienny (9h)"
+          },
+          {
+            "day": "Środa",
+            "start": "04:00",
+            "end": "08:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Jazda powrotna (praca w porze nocnej — limit 10h pracy)"
+          },
+          {
+            "day": "Środa",
+            "start": "08:30",
+            "end": "09:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Środa",
+            "start": "09:15",
+            "end": "13:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Powrót do bazy w Gdańsku (razem 14h powrotu)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-cp-2",
+    "code": "CP-2",
+    "number": 2,
+    "title": "Zadanie 2 (CP)",
+    "subtitle": "Trasa Kraków – Antwerpia",
+    "category": "Czas pracy kierowców",
+    "categoryCode": "CP",
+    "statement": "Jesteś dyspozytorem w firmie EuroLine. Firma realizuje stałe przewozy z Krakowa (PL) do Antwerpii (BE). Przewóz wykonuje jeden kierowca pojazdem powyżej 3,5 t DMC. Rozwiąż zgodnie z WE 561/2006 i ustawą o czasie pracy kierowców.\n\n\nZałożenia:\n* Pora nocna w firmie: 00:00–04:00.\n* W tygodniu poprzedzającym wyjazd kierowca wykorzystał 36h jazdy.\n* Przed wyjazdem formalności w bazie: 1,0h (inna praca).\n* Kierowca rozpoczyna pracę z Krakowa: poniedziałek 06:00.\n* Trasa i prędkości: Polska - 420 km przy 60 km/h, Niemcy - 320 km przy 80 km/h, Belgia - 80 km przy 80 km/h\n* Po 240 km (4,0h) w Wrocławiu – załadunek częściowy 1,0h pod nadzorem kierowcy.\n* Pierwszy odpoczynek dzienny: regularny 11,0h.\n* W Antwerpii rozładunek + ponowny załadunek pod nadzorem: 1,5h.\n* Powrót tą samą trasą (bez postoju we Wrocławiu).\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy Kraków → Antwerpia.\nEtap 2: Opracować plan przejazdu Kraków – Antwerpia w możliwie najkrótszym czasie zgodnie z przepisami.\nEtap 3: Opracować plan powrotu Antwerpia – Kraków w możliwie najkrótszym czasie zgodnie z przepisami.\nEtap 4: Ustalić, ile pełnych kursów (tam+z powrotem) kierowca wykona w następnym tygodniu i w ciągu dwóch kolejnych tygodni (limit 90h), jeśli w tygodniu poprzednim zużył 36h jazdy.",
+    "solution": "Krok 1: łączny czas jazdy\nPL 7,0h + DE 4,0h + BE 1,0h = 12,0h\n\n\nKrok 2: plan realizacji przewozu KRK → ANTW\n\n\nKrok 3: plan realizacji przewozu, powrót ANTW → KRK\n\n\nKrok 4 : Ilość pełnych kursów (tam+z powrotem) kierowca wykona w następnym tygodniu i w ciągu dwóch kolejnych tygodni (limit 90h), jeśli w tygodniu poprzednim zużył 36h jazdy.\n\n\n* Jazda „tam” = 12,0h\n* Jazda „z powrotem” ≈ 12,0h\n* 1 kurs (Tam+Powrót) ≈ 24,0h jazdy\n* Dostępny limit w następnym tygodniu: 90 − 36 = 54h\n* 54h ÷ 24h = 2,25 → 2 pełne kursy w następnym tyg.\n* 90h ÷ 24h = 3,75 → 3 pełne kursy w ciągu dwóch kolejnych tyg.\n\n\nEtap 3: Kierowca w następnym tygodniu może wykonać 2 pełne kursy, a w ciągu następnych dwóch tygodni będzie mógł zrealizować trzy pełne kursy.",
+    "highlights": [],
+    "scheduleTables": [
+      {
+        "id": "cp2-etap2",
+        "title": "Krok 2: Plan przejazdu Kraków – Antwerpia",
+        "crewMode": "single",
+        "expectedDriveHours": 12.0,
+        "summaryNote": "Pierwszy odpoczynek regularny (11h) kończy się o 04:45 we wtorek (poza porą nocną 00:00–04:00). Dojazd do Antwerpii o 07:45.",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "07:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Formalności w bazie (Kraków)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "07:00",
+            "end": "11:00",
+            "duration": "4h",
+            "activity": "Jazda",
+            "note": "240 km do Wrocławia"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:00",
+            "end": "12:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Załadunek częściowy we Wrocławiu (pod nadzorem)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:00",
+            "end": "12:30",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Łączna ciągła jazda 4,5h"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:30",
+            "end": "13:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "13:15",
+            "end": "17:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy w poniedziałek"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "17:45",
+            "end": "04:45",
+            "duration": "11h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Regularny odpoczynek dzienny (11h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "04:45",
+            "end": "07:45",
+            "duration": "3h",
+            "activity": "Jazda",
+            "note": "Dojazd do Antwerpii (razem 12h jazdy)"
+          }
+        ]
+      },
+      {
+        "id": "cp2-etap3",
+        "title": "Krok 3: Plan powrotu Antwerpia – Kraków",
+        "crewMode": "single",
+        "expectedDriveHours": 12.0,
+        "summaryNote": "Po rozładunku/załadunku kierowca realizuje 7h jazdy powrotnej we wtorek (10h łącznie we wtorek) i wraca do Krakowa w środę o 08:30.",
+        "rows": [
+          {
+            "day": "Wtorek",
+            "start": "07:45",
+            "end": "09:15",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Rozładunek i ponowny załadunek w Antwerpii"
+          },
+          {
+            "day": "Wtorek",
+            "start": "09:15",
+            "end": "10:45",
+            "duration": "1h 30m",
+            "activity": "Jazda",
+            "note": "Jazda powrotna (łączna ciągła 4,5h od 04:45)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "10:45",
+            "end": "11:30",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "11:30",
+            "end": "16:00",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Jazda powrotna (razem 9h we wtorek)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "16:00",
+            "end": "16:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa przed 10. godziną jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "16:45",
+            "end": "17:45",
+            "duration": "1h",
+            "activity": "Jazda",
+            "note": "Przedłużenie do 10h jazdy (razem 7h powrotu)"
+          },
+          {
+            "day": "Wtorek / Środa",
+            "start": "17:45",
+            "end": "02:45",
+            "duration": "9h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Skrócony odpoczynek dzienny (9h)"
+          },
+          {
+            "day": "Środa",
+            "start": "02:45",
+            "end": "07:15",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Jazda powrotna (5h pracy w porze nocnej ≤ 10h)"
+          },
+          {
+            "day": "Środa",
+            "start": "07:15",
+            "end": "08:00",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Środa",
+            "start": "08:00",
+            "end": "08:30",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Powrót do bazy w Krakowie (razem 12h powrotu)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-cp-3",
+    "code": "CP-3",
+    "number": 3,
+    "title": "Zadanie 3 (CP)",
+    "subtitle": "Trasa Warszawa - Kopenhaga",
+    "category": "Czas pracy kierowców",
+    "categoryCode": "CP",
+    "statement": "Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Warszawy (PL) do Kopenhagi (DK). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* Pora nocna obowiązuje od 01:00 do 05:00.\n* Kierowca wykonuje przewóz samodzielnie.\n* W tygodniu poprzedzającym wyjazd wykorzystał 42 godziny jazdy.\n* Przed wyjazdem w bazie: 1,0 godzina innej pracy (formalności, przygotowanie pojazdu).\n* Kierowca rozpoczyna pracę z Warszawy: poniedziałek, godz. 06:00.\n* Trasa: Polska – 595 km (średnia prędkość 70 km/h), Niemcy – 400 km (średnia prędkość 80 km/h), Dania – 150 km (średnia prędkość 75 km/h)\n* Łączny dystans: 1 145 km.\n* Po 315 km (okolice Poznania) – załadunek częściowy 1 h (pod nadzorem).\n* W Lubece (DE 680km od Poznania) kierowca zatrzymuje się na 30 minut żeby sprawdzić, czy wszystko jest w porządku z ładunkiem.\n* Rozładunek w Kopenhadze trwa 1,5 h (pod nadzorem).\n* Pierwszy odpoczynek ma być regularny (11 h).\n* Powrót tą samą trasą, bez przystanku w Poznaniu.\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy Warszawa - Kopenhaga\nEtap 2: Opracować plan przejazdu Warszawa - Kopenhaga w możliwie najkrótszym czasie zgodnie z przepisami.\nEtap 3: Opracować plan powrotu Kopenhaga - Lubeka (prędkość: 75km/h) w możliwie najkrótszym czasie zgodnie z przepisami.\nEtap 4: Ustalić, ile pełnych kursów Warszawa - Kopenhaga (tam+z powrotem) kierowca wykona w następnym tygodniu (limit 90h), jeśli w tygodniu poprzednim zużył 42h jazdy.",
+    "solution": "Krok 1: łączny czas jazdy\nPolska - 595 km ÷ 70km/h = 8,5h\nNiemcy - 400 km ÷ 80km/h = 5h\nDania - 150 km ÷ 75km/h = 2h\n\n\nKrok 2: Plan realizacji przewozu Warszawa – Kopenhaga\n\n\n\n\nKrok 3: Plan realizacji powrotu Kopenhaga – Lubeka\n\n\n\n\nKrok 4: Liczba kursów\nCała trasa w dwie strony: 15,5h x 2 = 31h\nKierowcy zostało: 90h - 42h = 48h\nIlość kursów: 48h ÷ 31h = 1,55 - 1 pełny kurs\n\n\nOdp. Kierowca w następnym tygodniu będzie mógł wykonać 1 pełny kurs.",
+    "highlights": [
+      "Odp. Kierowca w następnym tygodniu będzie mógł wykonać 1 pełny kurs."
+    ],
+    "scheduleTables": [
+      {
+        "id": "cp3-etap2",
+        "title": "Krok 2: Plan przejazdu Warszawa – Kopenhaga",
+        "crewMode": "single",
+        "expectedDriveHours": 15.5,
+        "summaryNote": "Odpoczynek przedłużony do 05:00 omija porę nocną (01:00–05:00). Dojazd do Kopenhagi we wtorek o 12:45.",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "07:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Formalności przed wyjazdem (Warszawa)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "07:00",
+            "end": "11:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "315 km do Poznania"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:30",
+            "end": "12:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:15",
+            "end": "13:15",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Załadunek częściowy w Poznaniu (pod nadzorem)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "13:15",
+            "end": "17:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy w poniedziałek"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "17:45",
+            "end": "05:00",
+            "duration": "11h 15m",
+            "activity": "Odpoczynek dzienny",
+            "note": "Regularny odpoczynek (min. 11h) — start po porze nocnej"
+          },
+          {
+            "day": "Wtorek",
+            "start": "05:00",
+            "end": "09:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Dojazd do Lubeki (680 km od Poznania = 9h łącznie)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "09:30",
+            "end": "10:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "10:15",
+            "end": "10:45",
+            "duration": "30 min",
+            "activity": "Inna praca",
+            "note": "Sprawdzenie mocowania ładunku w Lubece"
+          },
+          {
+            "day": "Wtorek",
+            "start": "10:45",
+            "end": "12:45",
+            "duration": "2h",
+            "activity": "Jazda",
+            "note": "150 km do Kopenhagi (razem 15,5h jazdy)"
+          }
+        ]
+      },
+      {
+        "id": "cp3-etap3",
+        "title": "Krok 3: Plan powrotu Kopenhaga – Lubeka",
+        "crewMode": "single",
+        "expectedDriveHours": 2.0,
+        "summaryNote": "Po rozładunku (1,5h) kierowca ma jeszcze limit jazdy dziennej (8,5h we wtorek) i dociera do Lubeki o 16:15.",
+        "rows": [
+          {
+            "day": "Wtorek",
+            "start": "12:45",
+            "end": "14:15",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Rozładunek w Kopenhadze (pod nadzorem)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "14:15",
+            "end": "16:15",
+            "duration": "2h",
+            "activity": "Jazda",
+            "note": "Powrót Kopenhaga – Lubeka (150 km ÷ 75 km/h = 2h)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-cp-9",
+    "code": "CP-9",
+    "number": 9,
+    "title": "Zadanie 9 (CP)",
+    "subtitle": "Trasa Białystok – Stuttgart",
+    "category": "Czas pracy kierowców",
+    "categoryCode": "CP",
+    "statement": "Jesteś osobą odpowiedzialną za organizację przewozów w firmie NorthCargo Logistics (siedziba: Białystok). Stały przewóz części przemysłowych z Białegostoku (PL) przez Hanower (DE) do Stuttgartu (DE). Powrót tą samą trasą. Obsada: jeden kierowca. Pora nocna w firmie: 00:00–04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* W tygodniu poprzedzającym wyjazd kierowca wykorzystał 45 h jazdy.\n* Pierwszy odpoczynek dzienny – skrócony 9h; kolejne zgodne z przepisami.\n* Formalności przed wyjazdem: 1 h.\n* Wyjazd: poniedziałek 06:00.\n* Dystanse i prędkości:\nBiałystok → Łódź: 300 km przy 60 km/h\nŁódź → Stuttgart: 1200 km przy 80 km/h\n* Operacje po drodze:\nŁódź (300 km): załadunek częściowy 2,5 h (bez nadzoru).\nHanower (700 km przed Stuttgartem): czynności administracyjne 1 h + rozładunek częściowy 1,5 h (pod nadzorem).\nStuttgart: czynności administracyjne 1h + rozładunek i pełny załadunek 3,5 h (pod nadzorem).\n* Powrót: tą samą trasą, bez postoju w Łodzi.\n\n\nNależy:\nEtap 1: Obliczyć czas jazdy z Białegostoku do Stuttgartu.\nEtap 2: Sporządzić szczegółowy harmonogram przejazdu na trasie Białystok – Stuttgart, w taki sposób, aby kierowca bez zbędnej zwłoki dojechał do miejsca rozładunku, uwzględniając podane założenia i przepisy (jazda, inna praca, przerwy, odpoczynki).\nEtap 3: Zaplanować godzinę rozładunku, załadunku i godzinę wyjazdu ze Stuttgartu.\nEtap 4: Ustalić, ile pełnych kursów (Białystok – Stuttgart – Białystok = 1 kurs) kierowca wykona w bieżącym tygodniu oraz czy może wykonać 4 kursy w ciągu kolejnych trzech tygodni. Odpowiedź należy uzasadnić.",
+    "solution": "Krok 1: łączny czas jazdy\nBiałystok - Łódź: 300 km ÷ 60 km/h = 5h\nŁódź - Stuttgart: 1200 km ÷ 80 km/h = 15h\nRazem: 20 h - 1500 km\n\n\nKrok 2: Plan przewozu Białystok – Stuttgart\n\n\n\n\n\n\nKrok 3: Zaplanować godzinę rozładunku, załadunku i godzinę wyjazdu ze Stuttgartu.\nCzynności administracyjne (1h) 04:00 - 05:00\nRozładunek i pełny załadunek (3,5h) 05:00 - 08:30\nGodzina wyjazdu 08:30\n\n\nKrok 4: ile kursów\nJazda w jedną stronę: 20 h\nKurs tam + powrót: 40 h jazdy.\nPozostałe godziny kierowcy w bieżacym tygodniu: 90 h - 45 h = 45 h\n\n\nOdp. W bieżącym tygodniu kierowca może wykonać jeden kurs. Nawet jakby miał do dyspozycji pełną liczbę godzin do wyjeżdżenia w tygodniu (56h) to i tak mógłby maksymalnie zrobić jeden kurs.\n\n\nW ciągu kolejnych trzech tygodni kierowca będzie mógł zrobić 90h (2 tyg) + 56h (za trzeci tydzień) = 146 h jazdy\n\n\n146 h ÷ 40h = 3,65 - 3 pełne kursy\n\n\nOdp. Kierowca nie będzie mógł w kolejnych trzech tygodniach wykonać 4 pełnych kursów.",
+    "highlights": [
+      "Odp. W bieżącym tygodniu kierowca może wykonać jeden kurs. Nawet jakby miał do dyspozycji pełną liczbę godzin do wyjeżdżenia w tygodniu (56h) to i tak mógłby maksymalnie zrobić jeden kurs.",
+      "Odp. Kierowca nie będzie mógł w kolejnych trzech tygodniach wykonać 4 pełnych kursów."
+    ],
+    "scheduleTables": [
+      {
+        "id": "cp9-etap2",
+        "title": "Krok 2: Plan przejazdu Białystok – Stuttgart (20h jazdy)",
+        "crewMode": "single",
+        "expectedDriveHours": 20.0,
+        "summaryNote": "Dwukrotne wydłużenie jazdy do 10h (Pon i Wt) oraz 9h skrócony odpoczynek pozwalają dotrzeć do Stuttgartu we wtorek o 20:00 (minimalny legalny czas zgodny z WE 561/2006).",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "07:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Formalności przed wyjazdem (Białystok)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "07:00",
+            "end": "11:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Ciągła jazda 4,5h w stronę Łodzi"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:30",
+            "end": "12:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:15",
+            "end": "12:45",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Dojazd do Łodzi (300 km = 5h)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:45",
+            "end": "15:15",
+            "duration": "2h 30m",
+            "activity": "Dyspozycja",
+            "note": "Załadunek częściowy w Łodzi bez nadzoru (zalicza przerwę)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "15:15",
+            "end": "19:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Łącznie 9,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "19:45",
+            "end": "20:30",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "20:30",
+            "end": "21:00",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Wydłużenie do 10h jazdy w poniedziałek"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "21:00",
+            "end": "06:00",
+            "duration": "9h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Skrócony odpoczynek dzienny (zgodnie z założeniem)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:00",
+            "end": "07:15",
+            "duration": "1h 15m",
+            "activity": "Jazda",
+            "note": "Dojazd do Hanoweru (500 km od Łodzi = 6h 15m)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "07:15",
+            "end": "09:45",
+            "duration": "2h 30m",
+            "activity": "Inna praca",
+            "note": "Hanower: 1h administracja + 1,5h rozładunek pod nadzorem"
+          },
+          {
+            "day": "Wtorek",
+            "start": "09:45",
+            "end": "13:00",
+            "duration": "3h 15m",
+            "activity": "Jazda",
+            "note": "Łączna ciągła jazda 4,5h od 06:00"
+          },
+          {
+            "day": "Wtorek",
+            "start": "13:00",
+            "end": "13:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "13:45",
+            "end": "18:15",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy we wtorek"
+          },
+          {
+            "day": "Wtorek",
+            "start": "18:15",
+            "end": "19:00",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa przed 10. godziną jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "19:00",
+            "end": "20:00",
+            "duration": "1h",
+            "activity": "Jazda",
+            "note": "Dojazd do Stuttgartu (razem 10h we wtorek, 20h łącznie)"
+          }
+        ]
+      },
+      {
+        "id": "cp9-etap3",
+        "title": "Krok 3: Odpoczynek, rozładunek i godzina wyjazdu ze Stuttgartu",
+        "crewMode": "single",
+        "expectedDriveHours": 0.0,
+        "summaryNote": "Po 9h odpoczynku skróconego (20:00–05:00) kierowca realizuje 1h formalności i 3,5h rozładunku/załadunku i może wyjechać w środę o 09:30.",
+        "rows": [
+          {
+            "day": "Wtorek / Środa",
+            "start": "20:00",
+            "end": "05:00",
+            "duration": "9h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Skrócony odpoczynek dzienny w Stuttgarcie"
+          },
+          {
+            "day": "Środa",
+            "start": "05:00",
+            "end": "06:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Czynności administracyjne w Stuttgarcie"
+          },
+          {
+            "day": "Środa",
+            "start": "06:00",
+            "end": "09:30",
+            "duration": "3h 30m",
+            "activity": "Inna praca",
+            "note": "Rozładunek i pełny załadunek — wyjazd powrotny o 09:30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-prom-7",
+    "code": "PROM-7",
+    "number": 7,
+    "title": "Zadanie 7 (PROM)",
+    "subtitle": "Trasa Częstochowa – Oslo (przeprawa promowa)",
+    "category": "Przeprawy promowe",
+    "categoryCode": "PROM",
+    "statement": "Jest Pan/Pani właścicielem firmy NordLine Logistics z siedzibą w Częstochowie, zajmującej się międzynarodowym transportem towarów. Firma podpisała kontrakt na regularny przewóz sprzętu przemysłowego do odbiorcy w Oslo (Norwegia). Przewóz realizuje jeden kierowca samochodem ciężarowym o DMC powyżej 3,5 t. Przeprawa promowa odbędzie się z Gdyni do Karlskrony (Szwecja). Powrót tą samą trasą. Na potrzeby ewidencji czasu pracy kierowców, pracodawca ustalił, że pora nocna trwa od 00:00 do 04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* przed rozpoczęciem podróży kierowca w Częstochowie załatwia formalności związane z wyjazdem – 1,0 godziny,\n* wyjazd z bazy z Częstochowy – poniedziałek, godz. 07:00,\n* odległość Częstochowy – Gdynia (terminal promowy) – 665 km,\n* odległość Karlskrona – Oslo – 630 km,\n* prom Gdynia – Karlskrona płynie 9 godzin (z miejscem do spania)\n* odprawa promowa trwa 1 godzinę przed wypłynięciem w drodze do Oslo\n* czas zjazdu z promu po dopłynięciu – 30 minut,\n* pierwszy prom z Gdyni wypływa o 07:00, następne co 12 godzin\n* średnia prędkość pojazdu 70 km/h,\n* w drodze do Oslo, po 315 km od Karlskrony, kierowca zatrzymuje się na załadunek częściowy (1,5 h pod nadzorem),\n* rozładunek w Oslo trwa 1,5 h (pod nadzorem), a ponowny załadunek 2,0 h (bez nadzoru)\n* firma odbiorcy i nadawcy czynna 24/7,\n* należy tak zaplanować harmonogram, aby kierowca do miejsca rozładunku dotarł do godziny 20:00 we wtorek.\n* Wjazd na powrotny prom w Karlskrony do Gdyni trwa 15 min.\n\n\nNależy:\nEtap 1: Obliczyć czas jazdy z Częstochowy do Oslo.\nEtap 2: Opracować szczegółowy plan realizacji przewozu Częstochowa - Oslo dla kierowcy, uwzględniając czas jazdy, inną pracę, przerwy i odpoczynki dobowo.\nEtap 3: Opracować plan powrotu (Oslo–Częstochowa) do momentu wjazdu kierowcy na prom w Karlskronie.\nEtap 4: Obliczyć, ile pełnych kursów (tam + powrót) kierowca może wykonać:\n* w ciągu jednego tygodnia,\n* w ciągu dwóch kolejnych tygodni.\nWynik uzasadnić zgodnie z limitami 56 h jazdy/tydzień i 90 h w dwóch tygodniach.",
+    "solution": "Krok 1: łączny czas jazdy\nCzęstochowa - Gdynia: 665 km ÷ 70 km/h = 9,5h\nKarlskrony - Oslo: 630 km ÷ 70 km/h = 9h\nRazem: 18,5h - 1295 km\n\n\nKrok 2: Plan realizacji przewozu Częstochowa – Oslo\n\n\n\n\n\n\nUdało się dojechać kierowcy do miejsca rozładunku do wtorku do godz. 20:00.\n\n\nKrok 3: Plan powrotu przewozu Oslo – Częstochowa\n\n\nKrok 4: Obliczyć, ile pełnych kursów kierowca może wykonać\nPełny kurs: 18,5h x 2 = 37h\nLiczba kursów w ciągu jednego tygodnia (56h): 56h ÷ 37h = 1,51 - 1 pełny kurs\nLiczba kursów w ciągu dwóch kolejnych tygodni (90h): 90h ÷ 37h = 2,43 - 2 pełne kursy\n\n\nOdp. Kierowca w ciągu tygodnia może wykonać 1 pełny kurs, a w ciągu dwóch tygodni 2 pełne kursy.",
+    "highlights": [
+      "Odp. Kierowca w ciągu tygodnia może wykonać 1 pełny kurs, a w ciągu dwóch tygodni 2 pełne kursy."
+    ],
+    "scheduleTables": [
+      {
+        "id": "prom7-etap2",
+        "title": "Krok 2: Plan przewozu Częstochowa – Gdynia – Karlskrona – Oslo",
+        "crewMode": "single",
+        "expectedDriveHours": 18.5,
+        "summaryNote": "Odpoczynek regularny 11h z jednym przerwaniem promowym (30 min zjazd w Karlskronie): 9h na promie + 2h po zjeździe. Dojazd do Oslo we wtorek o 17:45 (przed limitem 20:00).",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "07:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Formalności przed wyjazdem (wyjazd z bazy 07:00)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "07:00",
+            "end": "11:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Trasa Częstochowa – Gdynia cz. 1"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:30",
+            "end": "12:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:15",
+            "end": "16:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "16:45",
+            "end": "17:30",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa przed wydłużeniem jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "17:30",
+            "end": "18:00",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Dojazd do terminalu w Gdyni (razem 9,5h jazdy)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "18:00",
+            "end": "19:00",
+            "duration": "1h",
+            "activity": "Inna praca",
+            "note": "Odprawa i wjazd na prom o 19:00"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "19:00",
+            "end": "04:00",
+            "duration": "9h",
+            "activity": "Odpoczynek na promie",
+            "note": "Część 1 odpoczynku regularnego (rejs z koją)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "04:00",
+            "end": "04:30",
+            "duration": "30 min",
+            "activity": "Inna praca",
+            "note": "Zjazd z promu w Karlskronie (przerwanie ≤ 1h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "04:30",
+            "end": "06:30",
+            "duration": "2h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Dokończenie odpoczynku regularnego (9h + 2h = 11h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:30",
+            "end": "11:00",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "315 km z Karlskrony do miejsca załadunku"
+          },
+          {
+            "day": "Wtorek",
+            "start": "11:00",
+            "end": "11:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "11:45",
+            "end": "13:15",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Załadunek częściowy pod nadzorem"
+          },
+          {
+            "day": "Wtorek",
+            "start": "13:15",
+            "end": "17:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Dojazd do Oslo (razem 9h we wtorek — przed 20:00!)"
+          }
+        ]
+      },
+      {
+        "id": "prom7-etap3",
+        "title": "Krok 3: Plan powrotu Oslo – Karlskrona (wjazd na prom)",
+        "crewMode": "single",
+        "expectedDriveHours": 9.0,
+        "summaryNote": "Po rozładunku (1,5h) i załadunku bez nadzoru (2h) kierowca odbiera 9h skrócony odpoczynek i w środę wjeżdża na prom o 19:00.",
+        "rows": [
+          {
+            "day": "Wtorek",
+            "start": "17:45",
+            "end": "19:15",
+            "duration": "1h 30m",
+            "activity": "Inna praca",
+            "note": "Rozładunek w Oslo (pod nadzorem)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "19:15",
+            "end": "21:15",
+            "duration": "2h",
+            "activity": "Dyspozycja",
+            "note": "Ponowny załadunek w Oslo (bez nadzoru)"
+          },
+          {
+            "day": "Wtorek / Środa",
+            "start": "21:15",
+            "end": "06:15",
+            "duration": "9h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Skrócony odpoczynek dzienny (9h)"
+          },
+          {
+            "day": "Środa",
+            "start": "06:15",
+            "end": "10:45",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Oslo – Karlskrona cz. 1"
+          },
+          {
+            "day": "Środa",
+            "start": "10:45",
+            "end": "11:30",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Środa",
+            "start": "11:30",
+            "end": "16:00",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Dojazd do portu w Karlskronie (razem 9h jazdy)"
+          },
+          {
+            "day": "Środa",
+            "start": "16:00",
+            "end": "18:45",
+            "duration": "2h 45m",
+            "activity": "Dyspozycja",
+            "note": "Oczekiwanie na prom wypływający o 19:00"
+          },
+          {
+            "day": "Środa",
+            "start": "18:45",
+            "end": "19:00",
+            "duration": "15 min",
+            "activity": "Inna praca",
+            "note": "Wjazd na powrotny prom w Karlskronie"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-prom-8",
+    "code": "PROM-8",
+    "number": 8,
+    "title": "Zadanie 8 (PROM)",
+    "subtitle": "Przewóz międzynarodowy z przeprawą promową (BalticRoad)",
+    "category": "Przeprawy promowe",
+    "categoryCode": "PROM",
+    "statement": "Jesteś właścicielem firmy BalticRoad z siedzibą w Radomiu. Firma realizuje regularne dostawy do odbiorcy w Gudhjem (Dania, Bornholm). Przewóz wykonuje jeden kierowca zestawem pow. 3,5 t DMC. Przeprawa promowa: Gdańsk → Rønne (z kojami). Powrót tą samą trasą. Pora nocna w firmie: 00:00–04:00. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* Start z bazy w Radomiu: poniedziałek 05:30.\n* Średnia prędkość na całej trasie to 60 km/h\n* Radom → Płock: 315 km.\n* W Płocku: podpięcie naczepy + dokumenty: 45 min.\n* Płock → Bydgoszcz: 165 km; w Bydgoszczy rozład./załad. 45 min bez nadzoru\n* Bydgoszcz → Gdańsk (terminal): 120 km.\n* Odprawa promowa trwa 45 min\n* Prom wypływa 16:00 (kolejne co 8 h: 00:00, 08:00). Czas rejsu 5,5 h.\n* Zjazd z promu w Rønne: 30 min.\n* Rønne → Gudhjem: 30 km\n* Rozładunek w Gudhjem: 40 min pod nadzorem\n* Firma czynna 24/7.\n* dojazd DO ROZŁADUNKU w Gudhjem najpóźniej we wtorek 14:00.\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy Radom → Gudhjem.\nEtap 2: Opracować szczegółowy plan realizacji przewozu Radom → Gudhjem dla kierowcy, uwzględniając czas jazdy, inną pracę, przerwy i odpoczynki dobowo.",
+    "solution": "Krok 1: łączny czas jazdy\nRadom → Płock: 315 km ÷ 60 km/h = 5,25 h (5 h 15 min)\nPłock → Bydgoszcz: 165 km ÷ 60 km/h = 2,75 h (2 h 45 min)\nBydgoszcz → Gdańsk (terminal): 120 km ÷ 60 km/h = 2,0 h\nRønne → Gudhjem: 30 km ÷ 60 km/h = 0,5 h\nRazem: 10,5h\n\n\nKrok 2: plan przewozu",
+    "highlights": [],
+    "scheduleTables": [
+      {
+        "id": "prom8-etap2",
+        "title": "Krok 2: Plan przewozu Radom – Gdańsk – Rønne – Gudhjem",
+        "crewMode": "single",
+        "expectedDriveHours": 10.5,
+        "summaryNote": "Odpoczynek regularny 11h z jednym przerwaniem (45 min odprawa/wjazd): 5,5h przed promem + 5,5h na promie. Dojazd do Gudhjem we wtorek o 06:30 (przed 14:00).",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "05:30",
+            "end": "10:00",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Ciągła jazda 4,5h w stronę Płocka"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "10:00",
+            "end": "10:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "10:45",
+            "end": "11:30",
+            "duration": "45 min",
+            "activity": "Jazda",
+            "note": "Dojazd do Płocka (315 km = 5h 15m)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:30",
+            "end": "12:15",
+            "duration": "45 min",
+            "activity": "Inna praca",
+            "note": "Płock: podpięcie naczepy + dokumenty"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "12:15",
+            "end": "15:00",
+            "duration": "2h 45m",
+            "activity": "Jazda",
+            "note": "Płock – Bydgoszcz (165 km)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "15:00",
+            "end": "15:45",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Bydgoszcz: rozład./załad. 45 min bez nadzoru (zalicza przerwę)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "15:45",
+            "end": "17:45",
+            "duration": "2h",
+            "activity": "Jazda",
+            "note": "Bydgoszcz – Gdańsk (120 km; razem 10h jazdy)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "17:45",
+            "end": "23:15",
+            "duration": "5h 30m",
+            "activity": "Odpoczynek dzienny",
+            "note": "Część 1 odpoczynku regularnego w porcie Gdańsk"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "23:15",
+            "end": "00:00",
+            "duration": "45 min",
+            "activity": "Inna praca",
+            "note": "Odprawa i wjazd na prom o 00:00 (1 przerwanie ≤ 1h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "00:00",
+            "end": "05:30",
+            "duration": "5h 30m",
+            "activity": "Odpoczynek na promie",
+            "note": "Część 2 odpoczynku regularnego (5,5h + 5,5h = 11h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "05:30",
+            "end": "06:00",
+            "duration": "30 min",
+            "activity": "Inna praca",
+            "note": "Zjazd z promu w Rønne (już po odpoczynku 11h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:00",
+            "end": "06:30",
+            "duration": "30 min",
+            "activity": "Jazda",
+            "note": "Rønne – Gudhjem (30 km — dojazd 06:30, przed 14:00!)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:30",
+            "end": "07:10",
+            "duration": "40 min",
+            "activity": "Inna praca",
+            "note": "Rozładunek w Gudhjem pod nadzorem"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-prom-11",
+    "code": "PROM-11",
+    "number": 11,
+    "title": "Zadanie 11 (PROM)",
+    "subtitle": "Trasa Racibórz – Malmö (przeprawa promowa)",
+    "category": "Przeprawy promowe",
+    "categoryCode": "PROM",
+    "statement": "Komentarz: warto wrócić przed robieniem tego zadania do lekcji o czasie pracy kierowców: \"Prom\" - dzień 3.\nJesteś właścicielem firmy przewozowej, która realizuje przewozy towarów z Raciborza do Malmo w Szwecji. Przeprawa promowa następuje z Gdyni do Ystad w Szwecji. Prom odpływa z Gdyni jak i Ystad codziennie. Pierwszy prom wypływa o 06:00, a ostatni o 21:00, następne co 3 godziny. Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców. Przewóz realizuje jeden kierowca zestawem powyżej 3,5 t DMC. Pora nocna ustalona przez firmę to 00:00-04:00.\n\n\nDane i założenia:\n* W poprzednim tygodniu kierowca wykorzystał 50h jazdy\n* Odległość od bazy w Raciborzu do Gdyni to 600 km\n* Odległość od portu w Ystad do Malmo wynosi 560 km\n* Po 270 km jazdy pod Łodzią odbywa się doładunek towaru, który trwa 30 min\n* Średnia prędkość jazdy w Polsce wynosi 60 km/h a w Szwecji 80 km/h\n* Przewóz kierowca rozpoczyna o 06:00 w poniedziałek\n* Wjazd na prom trwa 30 min (trzeba się stawić na miejscu godzinę przed wypłynięciem), a zjad z promu trwa 15 min\n* Prom płynie 2,5h, kierowca ma zapewnione miejsce do spania\n* Po dojechaniu na miejsce odbywa się rozładunek, który trwa 2h 15min\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy dla kursu tam i z powrotem.\nEtap 2: Sporządzić szczegółowy harmonogram przejazdu na trasie Racibórz - Malmo, w taki sposób, aby kierowca dojechał do miejsca rozładunku i wykonał rozładunek, uwzględniając podane założenia i przepisy (jazda, inna praca, przerwy, odpoczynki, czas dyspozycji).\nEtap 3: Zaplanować rozpoczęcie kursu powrotnego ze wskazaniem, o której godzinie kierowca może taki kurs rozpocząć.\nEtap 4: Ustalić, ile pełnych kursów (Racibórz-Malmo-Racibórz) kierowca może wykonać w obecnym tygodniu.",
+    "solution": "Komentarz: Należy przede wszystkim zwrócić uwagę na to, że jest to zadanie, w którym odpoczynek nie odbywa się na promie. Oznacza to, że czas kierowcy podczas dyspozycji promowej traktujemy jako okres dyspozycji, ponieważ kierowca towarzyszy pojazdowi transportowanemu promem. Trzeba ten czas szczególnie zaznaczyć na planie, żeby egzaminator był pewny, że znamy przepisy. Jak to zrobić? Można narysować osobną kolumnę (np. po odpoczynku) o nazwie “Dyspozycja” lub zaznaczyć to jak w przykładzie rozwiązania zadania poniżej:\n\n\nKrok 1: łączny czas jazdy tam i z powrotem\nRacibórz - Gdynia (600 km ÷ 60 km/h) = 10 h,\nYstad - Malmo (560 km ÷ 80 km/h) = 7 h,\nŁączny czas jazdy w jedną strone = 17 h\nŁączny czas jazdy tam i z powrotem = 17 h x 2 = 34 h\n\n\nKrok 2: plan realizacji przewozu\n\n\n\n\nKrok 3: Kierowca zakończył rozładunek w Malmo o 18:45 - oznacza to, że w tym dniu pracował od 05:00-18:45 (13 godz. 45 min.). To znaczy, że nie może wziąć 11-godzinnego odpoczynku regularnego, bo nie starczy mu doby. W takim wypadku kierowca musi wziąć 9-godzinny odpoczynek skrócony. Wg planu (1 godz. i 15 min do odpoczynku skróconego) powrót już może rozpocząć o 18:45.\n\n\nKomentarz: Powyższy opis w \"Krok 3\" nie musi być aż tak rozbudowany na samym egzaminie, aczkolwiek warto wykazać się wiedzą i napisać więcej niż mniej :)\n\n\nKrok 4: Ilość pełnych kursów (Racibórz - Malmo - Racibórz) w obecnym tygodniu\nIlość godzin jazdy wykorzystane w poprzednim tygodniu: 50h\nIlość godzin jazdy, które zostały w obecnym tygodniu: 90h - 50h = 40h\nŁączny czas jazdy tam i z powrotem to: 34h\nIlość możliwych pełnych kursów: 40h ÷ 34h = 1,18 - 1 pełny kurs\n\n\nOdp. Kierowca w obecnym tygodniu może wykonać jeszcze 1 pełny kurs.",
+    "highlights": [
+      "Odp. Kierowca w obecnym tygodniu może wykonać jeszcze 1 pełny kurs."
+    ],
+    "scheduleTables": [
+      {
+        "id": "prom11-etap2",
+        "title": "Krok 2: Plan przewozu Racibórz – Gdynia – Ystad – Malmö",
+        "crewMode": "single",
+        "expectedDriveHours": 17.0,
+        "summaryNote": "Odpoczynek regularny 11h odbywa się w Gdyni (18:00–05:00), a rejs 2,5h traktowany jest jako okres dyspozycji. Rozładunek kończy się we wtorek o 18:45.",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "06:00",
+            "end": "10:30",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "270 km do Łodzi"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "10:30",
+            "end": "11:15",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:15",
+            "end": "11:45",
+            "duration": "30 min",
+            "activity": "Inna praca",
+            "note": "Doładunek towaru pod Łodzią"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:45",
+            "end": "16:15",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Razem 9h jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "16:15",
+            "end": "17:00",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa przed 10. godziną jazdy"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "17:00",
+            "end": "18:00",
+            "duration": "1h",
+            "activity": "Jazda",
+            "note": "Dojazd do Gdyni (razem 600 km = 10h jazdy)"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "18:00",
+            "end": "05:00",
+            "duration": "11h",
+            "activity": "Odpoczynek dzienny",
+            "note": "Regularny odpoczynek dzienny w Gdyni (prom o 06:00)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "05:00",
+            "end": "05:30",
+            "duration": "30 min",
+            "activity": "Dyspozycja",
+            "note": "Stawienie się w porcie 1h przed promem"
+          },
+          {
+            "day": "Wtorek",
+            "start": "05:30",
+            "end": "06:00",
+            "duration": "30 min",
+            "activity": "Inna praca",
+            "note": "Wjazd na prom w Gdyni"
+          },
+          {
+            "day": "Wtorek",
+            "start": "06:00",
+            "end": "08:30",
+            "duration": "2h 30m",
+            "activity": "Dyspozycja",
+            "note": "Przeprawa promowa Gdynia – Ystad (okres dyspozycji!)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "08:30",
+            "end": "08:45",
+            "duration": "15 min",
+            "activity": "Inna praca",
+            "note": "Zjazd z promu w Ystad"
+          },
+          {
+            "day": "Wtorek",
+            "start": "08:45",
+            "end": "13:15",
+            "duration": "4h 30m",
+            "activity": "Jazda",
+            "note": "Ystad – Malmö cz. 1"
+          },
+          {
+            "day": "Wtorek",
+            "start": "13:15",
+            "end": "14:00",
+            "duration": "45 min",
+            "activity": "Przerwa",
+            "note": "Przerwa po 4,5h jazdy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "14:00",
+            "end": "16:30",
+            "duration": "2h 30m",
+            "activity": "Jazda",
+            "note": "Dojazd do Malmö (razem 560 km = 7h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "16:30",
+            "end": "18:45",
+            "duration": "2h 15m",
+            "activity": "Inna praca",
+            "note": "Rozładunek w Malmö — zakończenie o 18:45"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-obsada-4",
+    "code": "OBSADA-4",
+    "number": 4,
+    "title": "Zadanie 4 (OBSADA)",
+    "subtitle": "Trasa Gdańsk – Zagrzeb (załoga dwuosobowa)",
+    "category": "Obsada dwuosobowa",
+    "categoryCode": "OBSADA",
+    "statement": "Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Gdańsk (PL) do Zagrzebia (HR). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* Pora nocna obowiązuje od 01:00 do 05:00.\n* Przed wyjazdem w bazie: 1,0 godzina innej pracy (formalności, przygotowanie pojazdu).\n* Załoga rozpoczyna pracę z Gdańska : środa, godz. 06:00.\n* Odległość z Gdańska do granicy to 570 km\n* Łączny dystans: 2530 km\n* Prędkość jazdy w Polsce to 60 km/h, zagranicą 70 km/h\n* Po przejechaniu 640 km jeden z kierowców zatrzymuje się żeby sprawdzić mocowania ładunku na 30 min\n* Po dojechaniu do Zagrzebia załoga załatwia niezbędne formalności administracyjne przez 2h\n* Czas rozładunku pojazdu w Zagrzebiu to 1h pod nadzorem załogi\n* W drodze powrotnej po 280km nastąpi załadunek pojazdu, który potrwa 2h\n* Firma w Zagrzebiu otwarta jest 24/7\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy Gdańsk – Zagrzeb oraz zaproponować i uzasadnić liczebność obsady.\nEtap 2: Opracować plan przejazdu Gdańsk – Zagrzeb w możliwie najkrótszym czasie zgodnie z przepisami biorąc pod uwagę fakt, że powrót musi nastąpić w tym samym tygodniu.\nEtap 3: Opracować plan powrotu Zagrzeb – Gdańsk w możliwie najkrótszym czasie zgodnie z przepisami. Dodatkowo należy podać, o której godzinie, bez zwłoki, może rozpocząć kurs powrotny po załadunku.\nEtap 4: Ustalić, czy załoga jest w stanie wykonać 4 takie same kursy tam i z powrotem w następnych dwóch tygodniach.",
+    "solution": "Krok 1: łączny czas jazdy\nPolska - 570 km ÷ 60km/h = 9,5h\nZagranica - 1960 km ÷ 70km/h = 28h\nRazem: 9,5h + 28h = 37,5h\n\n\nNależy wybrać obsadę w postaci załogi dwuosobowej, ponieważ liczba godzin pełnego przewozu (tam+powrot) przekracza zdolności jednego kierowcy - 37,5h x 2 = 75h\n\n\nKrok 2: Plan realizacji przewozu Gdańsk – Zagrzeb\n\n\n\n\nKrok 3: Plan powrotu do załadunku\n\n\n\n\nKrok 4: liczba kursów\nCała trasa w dwie strony: 37,5h x 2 = 75h\nJazda załogi: 90h x 2 = 180h\nIlość kursów: 180h ÷ 75h = 2,4 - 2 pełne kursy\n\n\nOdp. Załoga w kolejnych dwóch tygodniach nie będzie mogła wykonać 4 kursów.",
+    "highlights": [
+      "Odp. Załoga w kolejnych dwóch tygodniach nie będzie mogła wykonać 4 kursów."
+    ],
+    "scheduleTables": [
+      {
+        "id": "obs4-etap2",
+        "title": "Krok 2: Plan przewozu Gdańsk – Zagrzeb (załoga 2-osobowa, 37,5h)",
+        "crewMode": "double",
+        "expectedDriveHours": 37.5,
+        "summaryNote": "Dwa 30-godzinne cykle załogi dwuosobowej (18h + 19,5h jazdy) z 9h odpoczynkiem i respektowaniem 10h limitu pracy w porze nocnej (01:00–05:00). Dojazd: piątek 06:00.",
+        "rows": [
+          {
+            "day": "Środa",
+            "start": "06:00",
+            "end": "07:00",
+            "duration": "1h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Formalności w bazie Gdańsk"
+          },
+          {
+            "day": "Środa",
+            "start": "07:00",
+            "end": "11:30",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 prowadzi 4,5h; K2 przerwa/dyspozycja"
+          },
+          {
+            "day": "Środa",
+            "start": "11:30",
+            "end": "16:00",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 4,5h (razem 9h jazdy)"
+          },
+          {
+            "day": "Środa",
+            "start": "16:00",
+            "end": "17:30",
+            "duration": "1h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 prowadzi 1,5h — łącznie 10,5h (640 km)"
+          },
+          {
+            "day": "Środa",
+            "start": "17:30",
+            "end": "18:00",
+            "duration": "30 min",
+            "driver1": "Inna praca",
+            "driver2": "Dyspozycja",
+            "note": "K1 sprawdza mocowanie ładunku (30 min)"
+          },
+          {
+            "day": "Środa",
+            "start": "18:00",
+            "end": "21:00",
+            "duration": "3h",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 kończy 9h jazdy w 1. cyklu"
+          },
+          {
+            "day": "Środa / Czwartek",
+            "start": "21:00",
+            "end": "01:30",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 kończy 9h jazdy (10h pracy z formalnościami — limit nocny!)"
+          },
+          {
+            "day": "Czwartek",
+            "start": "01:30",
+            "end": "10:30",
+            "duration": "9h",
+            "driver1": "Odpoczynek dzienny",
+            "driver2": "Odpoczynek dzienny",
+            "note": "Odpoczynek załogi dwuosobowej (9h w cyklu 30h)"
+          },
+          {
+            "day": "Czwartek",
+            "start": "10:30",
+            "end": "15:00",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "Cykl 2: K1 prowadzi 4,5h"
+          },
+          {
+            "day": "Czwartek",
+            "start": "15:00",
+            "end": "19:30",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "Cykl 2: K2 prowadzi 4,5h"
+          },
+          {
+            "day": "Czwartek / Piątek",
+            "start": "19:30",
+            "end": "00:00",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "Cykl 2: K1 ma 9h jazdy"
+          },
+          {
+            "day": "Piątek",
+            "start": "00:00",
+            "end": "04:30",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "Cykl 2: K2 ma 9h jazdy"
+          },
+          {
+            "day": "Piątek",
+            "start": "04:30",
+            "end": "05:30",
+            "duration": "1h",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 wydłuża do 10h jazdy (≤ 10h limit nocny)"
+          },
+          {
+            "day": "Piątek",
+            "start": "05:30",
+            "end": "06:00",
+            "duration": "30 min",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 dojeżdża do Zagrzebia (razem 37,5h jazdy)"
+          }
+        ]
+      },
+      {
+        "id": "obs4-etap3",
+        "title": "Krok 3: Odpoczynek w Zagrzebiu i powrót do zakończenia załadunku (280 km)",
+        "crewMode": "double",
+        "expectedDriveHours": 4.0,
+        "summaryNote": "Po odpoczynku 9h załoga wykonuje formalności (2h) i rozładunek (1h), jedzie 280 km (4h) na załadunek (2h). Kurs powrotny może ruszyć w sobotę o 00:00.",
+        "rows": [
+          {
+            "day": "Piątek",
+            "start": "06:00",
+            "end": "15:00",
+            "duration": "9h",
+            "driver1": "Odpoczynek dzienny",
+            "driver2": "Odpoczynek dzienny",
+            "note": "Odpoczynek załogi po cyklu 2"
+          },
+          {
+            "day": "Piątek",
+            "start": "15:00",
+            "end": "17:00",
+            "duration": "2h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Formalności administracyjne w Zagrzebiu"
+          },
+          {
+            "day": "Piątek",
+            "start": "17:00",
+            "end": "18:00",
+            "duration": "1h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Rozładunek w Zagrzebiu pod nadzorem załogi"
+          },
+          {
+            "day": "Piątek",
+            "start": "18:00",
+            "end": "22:00",
+            "duration": "4h",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "Powrót 280 km (÷ 70 km/h = 4h) na załadunek"
+          },
+          {
+            "day": "Piątek",
+            "start": "22:00",
+            "end": "00:00",
+            "duration": "2h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Załadunek (2h) — wyjazd powrotny w sobotę o 00:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-obsada-5",
+    "code": "OBSADA-5",
+    "number": 5,
+    "title": "Zadanie 5 (OBSADA)",
+    "subtitle": "Trasa Piła – Brest (załoga dwuosobowa)",
+    "category": "Obsada dwuosobowa",
+    "categoryCode": "OBSADA",
+    "statement": "Jesteś dyspozytorem w firmie TransNordic, realizującej przewozy międzynarodowe. Opracuj plan przewozu dla kierowcy wykonującego kurs z Piły (PL) do Brest (FR). Zadanie proszę rozwiązać zgodnie z przepisami Rozporządzenia (WE) nr 561/2006 oraz ustawy o czasie pracy kierowców.\n\n\nDane i założenia:\n* Pora nocna obowiązuje od 01:00 do 05:00.\n* Przed wyjazdem w bazie: 1,5h załatwiania formalności przed wyjazdem.\n* Załoga rozpoczyna pracę w poniedziałek, godz. 05:00.\n* Odległość z Piły do granicy to 825 km\n* Łączny dystans: 2665 km\n* Prędkość jazdy w Polsce to 75 km/h, za granicą 80 km/h\n* Po przejechaniu 562,5 km załoga zatrzymuje się na 30 min żeby sprawdzić mocowania ładunku\n* Po przejechaniu 112,5 km od ostatniego zatrzymania żeby sprawdzić mocowania ładunku, załoga zatrzymuje się na doładunek, który trwa 1h\n* Załoga po 1665 km od Piły zatrzymuje się w Paryżu w celu częściowego załadunku, który trwa 1h pod nadzorem jednego kierowcy.\n* Po dojechaniu do Brest załoga załatwia niezbędne formalności administracyjne przez 1h\n* Rozładunek i ponowny załadunek w Brest trwa 2h pod nadzorem obu kierowców.\n* Firma w Brest jest otwarta 24/7\n* Pojazd wraca tą samą trasą przez Paryż oddalonego 960 km od Brest, gdzie przebiegają czynności załadunkowe przez 1h\n\n\nNależy:\nEtap 1: Obliczyć łączny czas jazdy Piła– Brest.\nEtap 2: Opracować plan przejazdu Piła– Brest zgodnie z przepisami. Należy wyraźnie wyszczególnij czynności poszczególnych kierowców na trasie.\nEtap 3: Opracować plan powrotu Brest – Piła. Zaplanować godzinę rozładunku i załadunku. Plan należy opracować do zakończenia czynności załadunkowych w Paryżu.\nEtap 4: Ustalić, czy załoga jest w stanie wykonać 2 takie same kursy tam i z powrotem w następnych dwóch tygodniach.",
+    "solution": "Krok 1: łączny czas jazdy\nPolska - 825 km ÷ 75km/h = 11h\nZagranica - 1840 km ÷ 80km/h = 23h\nRazem: 11h + 23h = 34h\n\n\nKrok 2: Plan realizacji przewozu Piła – Brest\n\n\n\n\nKrok 3: Plan realizacji przewozu Brest – Piła\n\n\nKrok 4: liczba kursów\nCała trasa w dwie strony: 34h x 2 = 68h\nJazda załogi: 90h x 2 = 180h\nIlość kursów: 180h ÷ 68h = 2,65 - 2 pełne kursy\n\n\nOdp. Załoga w kolejnych dwóch tygodniach będzie mogła wykonać 2 pełne kursy.",
+    "highlights": [
+      "Odp. Załoga w kolejnych dwóch tygodniach będzie mogła wykonać 2 pełne kursy."
+    ],
+    "scheduleTables": [
+      {
+        "id": "obs5-etap2",
+        "title": "Krok 2: Plan przewozu Piła – Brest (załoga 2-osobowa, 34h)",
+        "crewMode": "double",
+        "expectedDriveHours": 34.0,
+        "summaryNote": "Cykl 1 kończy się o 01:00 (omijając porę nocną). W Cyklu 2 po 21,5h następuje 1h załadunek w Paryżu (1 kierowca), a dojazd do Brest następuje w środę o 04:00.",
+        "rows": [
+          {
+            "day": "Poniedziałek",
+            "start": "05:00",
+            "end": "06:30",
+            "duration": "1h 30m",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Formalności przed wyjazdem (Piła)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "06:30",
+            "end": "11:00",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 prowadzi 4,5h"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "11:00",
+            "end": "14:00",
+            "duration": "3h",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 3h (razem 7,5h = 562,5 km)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "14:00",
+            "end": "14:30",
+            "duration": "30 min",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Sprawdzenie mocowania ładunku (30 min)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "14:30",
+            "end": "16:00",
+            "duration": "1h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 1,5h (112,5 km; razem 9h)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "16:00",
+            "end": "17:00",
+            "duration": "1h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Doładunek towaru (1h)"
+          },
+          {
+            "day": "Poniedziałek",
+            "start": "17:00",
+            "end": "21:30",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 kończy 9h jazdy w 1. cyklu"
+          },
+          {
+            "day": "Poniedziałek / Wtorek",
+            "start": "21:30",
+            "end": "01:00",
+            "duration": "3h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 3,5h — koniec przed porą nocną 01:00 (17h jazdy)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "01:00",
+            "end": "10:00",
+            "duration": "9h",
+            "driver1": "Odpoczynek dzienny",
+            "driver2": "Odpoczynek dzienny",
+            "note": "Odpoczynek załogi dwuosobowej (9h)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "10:00",
+            "end": "14:30",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "Cykl 2: K1 dojeżdża do Paryża (1665 km = 21,5h łącznie)"
+          },
+          {
+            "day": "Wtorek",
+            "start": "14:30",
+            "end": "15:30",
+            "duration": "1h",
+            "driver1": "Inna praca",
+            "driver2": "Dyspozycja",
+            "note": "Załadunek częściowy w Paryżu pod nadzorem 1 kierowcy"
+          },
+          {
+            "day": "Wtorek",
+            "start": "15:30",
+            "end": "20:00",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 4,5h"
+          },
+          {
+            "day": "Wtorek / Środa",
+            "start": "20:00",
+            "end": "00:30",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 ma 9h jazdy i 10h pracy"
+          },
+          {
+            "day": "Środa",
+            "start": "00:30",
+            "end": "04:00",
+            "duration": "3h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 dojeżdża do Brest (razem 34h jazdy; 8h pracy ≤ 10h noc)"
+          }
+        ]
+      },
+      {
+        "id": "obs5-etap3",
+        "title": "Krok 3: Plan powrotu Brest – Paryż (do zakończenia załadunku)",
+        "crewMode": "double",
+        "expectedDriveHours": 12.0,
+        "summaryNote": "Po 9h odpoczynku i 3h obsługi w Brest załoga pokonuje 960 km (12h) do Paryża z podziałem zmian zachowującym limit 10h pracy nocnej i kończy załadunek w czwartek o 05:00.",
+        "rows": [
+          {
+            "day": "Środa",
+            "start": "04:00",
+            "end": "13:00",
+            "duration": "9h",
+            "driver1": "Odpoczynek dzienny",
+            "driver2": "Odpoczynek dzienny",
+            "note": "Odpoczynek załogi w Brest"
+          },
+          {
+            "day": "Środa",
+            "start": "13:00",
+            "end": "14:00",
+            "duration": "1h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Formalności administracyjne w Brest"
+          },
+          {
+            "day": "Środa",
+            "start": "14:00",
+            "end": "16:00",
+            "duration": "2h",
+            "driver1": "Inna praca",
+            "driver2": "Inna praca",
+            "note": "Rozładunek i ponowny załadunek (pod nadzorem obu)"
+          },
+          {
+            "day": "Środa",
+            "start": "16:00",
+            "end": "20:30",
+            "duration": "4h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 prowadzi 4,5h"
+          },
+          {
+            "day": "Środa / Czwartek",
+            "start": "20:30",
+            "end": "01:00",
+            "duration": "4h 30m",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 prowadzi 4,5h (razem 9h)"
+          },
+          {
+            "day": "Czwartek",
+            "start": "01:00",
+            "end": "03:30",
+            "duration": "2h 30m",
+            "driver1": "Jazda",
+            "driver2": "Dyspozycja",
+            "note": "K1 prowadzi 2,5h (razem 10h pracy — limit nocny)"
+          },
+          {
+            "day": "Czwartek",
+            "start": "03:30",
+            "end": "04:00",
+            "duration": "30 min",
+            "driver1": "Dyspozycja",
+            "driver2": "Jazda",
+            "note": "K2 dojeżdża do Paryża (960 km = 12h)"
+          },
+          {
+            "day": "Czwartek",
+            "start": "04:00",
+            "end": "05:00",
+            "duration": "1h",
+            "driver1": "Dyspozycja",
+            "driver2": "Inna praca",
+            "note": "Załadunek w Paryżu (K2 9h pracy ≤ 10h) — koniec o 05:00"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "task-w-1",
+    "code": "W-1",
+    "number": 1,
+    "title": "Zadanie 1 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo Jarex zatrudnia dwóch kierowców zarabiających brutto po 3 950 zł. Do obliczeń zakładamy następujące stawki:\n\n\n* ubezpieczenie emerytalne 18% (płacone po połowie przez pracownika i pracodawcę),\n* ubezpieczenie rentowe 3,5% - pracownik, 8% - pracodawca\n* ubezpieczenie chorobowe 3% (pracownik),\n* ubezpieczenie wypadkowe 1% (pracodawca),\n* ubezpieczenie zdrowotne 6% (pracownik),\n* Fundusz Pracy 1% (pracodawca).\n\n\nPodatek dochodowy od wynagrodzenia: 18%.\n\n\nW celu dokonania obliczeń należy przyjąć, że liczba dni roboczych w miesiącu wynosi 21, a nominalny czas pracy 8 godzin dziennie (razem 168 h/m-c). Należy przyjąć, że kierowcy nie mają innych potrąceń niż wymienione w zadaniu. Dla każdego kierowcy do obliczeń należy uwzględnić koszt uzyskania przychodu – 120 zł/m-c oraz ulgę podatkową w wysokości 60 zł/m-c.\n\n\nOblicz\nETAP 1 - Płacę netto 1-go kierowcy.\nETAP 2 - Płacę brutto 2-go kierowcy przy założeniu pracy w godzinach nadliczbowych w liczbie 8 godz. (praca w niedzielę); dodatek za nadgodziny w niedzielę przyjmij 100% (czyli płatne 200% stawki godzinowej).\nETAP 3 - Jaką kwotę obciążeń z tytułu wynagrodzenia 1-go kierowcy ponosi pracodawca (łącznie z jego wynagrodzeniem).\n\n\nWAŻNE\nNie wystarczą same obliczenia. Do każdego obliczenia musisz dodać komentarz, co aktualnie liczysz. Dodatkowo do każdego pytania (etapu) musi być udzielona odpowiedź. Pamiętaj, że zaokrąglasz do pełnych złotych w etapie wyliczania podatku dochodowego - zaokrąglij podstawę opodatkowania i zaliczkę na podatek dochodowy. Resztę kwot podawaj do 0,01 zł.",
+    "solution": "Krok 1. Dane podstawowe\nWynagrodzenie brutto = 3 950,00 zł\nKUP = 120,00 zł\nUlga podatkowa = 60,00 zł\nStawki składek pracownika:\nEmerytalna 9% (połowa z 18%)\nRentowa 3,5%\nChorobowa 3%\nZdrowotna 6%\n\n\nKrok 2. Składki społeczne pracownika (liczone od brutto)\n* Emerytalna: 3 950 × 9% = 355,50 zł\n* Rentowa: 3 950 × 3,5% = 138,25 zł\n* Chorobowa: 3 950 × 3% = 118,50 zł\n* Suma składek społecznych = 612,25 zł\nKomentarz: To kwota potrącana z brutto na obowiązkowe ubezpieczenia społeczne pracownika.\n\n\nKrok 3. Podstawa zdrowotna\n= Brutto − składki społeczne = 3 950,00 − 612,25 = 3 337,75 zł\n\n\nKrok 4. Składka zdrowotna (6%)\n= 3 337,75 × 6% = 200,27 zł\n\n\nKrok 5. Podstawa opodatkowania (zaokrąglenie do pełnych zł)\n= Brutto − składki społeczne − KUP\n= 3 950,00 − 612,25 − 120,00 = 3 217,75 zł → 3 218 zł\n\n\nKrok 6. Zaliczka na PIT\n= 3 218 × 18% = 579,24 zł\nPo uldze 60 zł = 579,24 − 60 = 519,24 zł → 519 zł (pełne zł)\n\n\nKrok 7. Wynagrodzenie netto\n= Brutto − składki społeczne − składka zdrowotna − PIT\n= 3 950,00 − 612,25 − 200,27 − 519,00\n= 2 618,48 zł\n\n\n👉 Odpowiedź do ETAP 1: Płaca netto 1-go kierowcy wynosi 2 618,48 zł.\n\n\nETAP 2 – Płaca brutto 2-go kierowcy (z nadgodzinami w niedzielę)\nKrok 1. Nominalny czas pracy\n21 dni × 8 h = 168 h\n\n\nKrok 2. Stawka godzinowa brutto\n3 950,00 / 168 = 23,51 zł/h\n\n\nKrok 3. Wynagrodzenie za nadgodziny (8 h × 200% stawki)\n= 8 h × 23,51 zł × 2 = 376,16 zł\n\n\nKrok 4. Brutto z nadgodzinami\n= 3 950,00 + 376,16 = 4 326,16 zł\n\n\n👉 Odpowiedź do ETAP 2: Płaca brutto 2-go kierowcy (z 8 godzinami niedzielnych nadgodzin) wynosi 4 326,16 zł.\n\n\nETAP 3 – Koszt pracodawcy za 1-go kierowcę\nDane – składki pracodawcy:\n* Emerytalna 9%\n* Rentowa 8%\n* Wypadkowa 1%\n* Fundusz Pracy 1%\n\n\nKrok 1. Składki pracodawcy (od brutto 3 950,00 zł)\n* Emerytalna: 3 950 × 9% = 355,50 zł\n* Rentowa: 3 950 × 8% = 316,00 zł\n* Wypadkowa: 3 950 × 1% = 39,50 zł\n* Fundusz Pracy: 3 950 × 1% = 39,50 zł\nSuma składek pracodawcy = 750,50 zł\nKomentarz: To dodatkowe obciążenia, które pracodawca musi zapłacić do ZUS oprócz brutto.\n\n\nKrok 2. Łączny koszt pracodawcy\n= Brutto + składki pracodawcy\n= 3 950,00 + 750,50 = 4 700,50 zł\n\n\n👉 Odpowiedź do ETAP 3: Łączny koszt pracodawcy z tytułu wynagrodzenia 1-go kierowcy wynosi 4 700,50 zł.",
+    "highlights": [
+      "Odpowiedź do ETAP 1: Płaca netto 1-go kierowcy wynosi 2 618,48 zł.",
+      "Odpowiedź do ETAP 2: Płaca brutto 2-go kierowcy (z 8 godzinami niedzielnych nadgodzin) wynosi 4 326,16 zł.",
+      "Odpowiedź do ETAP 3: Łączny koszt pracodawcy z tytułu wynagrodzenia 1-go kierowcy wynosi 4 700,50 zł."
+    ]
+  },
+  {
+    "id": "task-w-2",
+    "code": "W-2",
+    "number": 2,
+    "title": "Zadanie 2 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo zatrudnia dwóch kierowców z wynagrodzeniem zasadniczym brutto 7 600 zł. Stawki:\n* ubezp. emerytalne 18% (9% pracownik, 9% pracodawca),\n* ubezp. rentowe 3,5% pracownik, 8% pracodawca,\n* ubezp. chorobowe 3% pracownik,\n* ubezp. wypadkowe 1% pracodawca,\n* ubezp. zdrowotne 6% pracownik,\n* Fundusz Pracy 1% pracodawca,\n* PIT 18%, koszt utraconych przychodów (KUP) 120 zł/mc, ulga 60 zł/mc.\n\n\nZałożenia czasu pracy: 20 dni roboczych × 8h = 160h/m-c.\n\n\nOblicz:\nETAP 1 – płacę netto 1-go kierowcy, który ma 11% dodatku stażowego (brak nieobecności).\nETAP 2 – płacę brutto 2-go kierowcy, który przepracował dodatkowo: 2 godziny w 1 nieplanowaną niedzielę (+100% = 200% stawki) oraz dwa wtorki po 3 dodatkowe godziny każdy (+50% = 150% stawki).\n\n\nZaokrąglenia: wszystkie kwoty do 0,01 zł, z wyjątkiem podstawy opodatkowania i zaliczki PIT – do pełnych zł.",
+    "solution": "ETAP 1 – płaca netto 1-go kierowcy (z dodatkiem stażowym 11%)\n\n\nKrok 1. Brutto „po korektach” (dodatek stażowy)\n* Dodatek stażowy = 11% × 7 600,00 = 836,00 zł\n* Brutto po korektach = 7 600,00 + 836,00 = 8 436,00 zł\n\n\nKomentarz: Najpierw doliczam dodatek stażowy do wynagrodzenia zasadniczego, to będzie podstawa do składek i podatku.\n\n\nKrok 2. Składki społeczne pracownika (od 8 436,00 zł)\n* Emerytalna 9%: 8 436,00 × 9% = 759,24 zł\n* Rentowa 3,5%: 8 436,00 × 3,5% = 295,26 zł\n* Chorobowa 3%: 8 436,00 × 3% = 253,08 zł\nSuma składek społecznych = 1 307,58 zł\n\n\nKrok 3. Podstawa zdrowotna\n8 436,00 − 1 307,58 = 7 128,42 zł\n\n\nKomentarz: Podstawę zdrowotną wyznaczam odejmując sumę składek społ. od brutto po korektach.\n\n\nKrok 4. Składka zdrowotna 6%\n7 128,42 × 6% = 427,71 zł\n\n\nKrok 5. Podstawa opodatkowania (pełne zł)\n8 436,00 − 1 307,58 − 120,00 = 7 008,42 zł → 7 008 zł\n\n\nKomentarz: Do podatku potrzebuję podstawy opodatkowania – odejmuję sumę składek społ. i koszt utraconych przychodów (KUP), a wynik zaokrąglam do pełnych zł.\n\n\nKrok 6. Zaliczka na PIT (pełne zł)\n7 008 × 18% = 1 261,44 zł\nOdejmujemy ulge 60 zł: 1 261,44 − 60 = 1 201,44 zł → 1 201 zł\n\n\nKrok 7. Wynagrodzenie netto\n8 436,00 − 1 307,58 − 427,71 − 1 201,00 = 5 499,71 zł\n\n\nKomentarz: Netto = brutto po korektach − suma składek społ. − zdrowotna − PIT.\n\n\nOdpowiedź – ETAP 1: płaca netto 1-go kierowcy = 5 499,71 zł.\n\n\nETAP 2 – płaca brutto 2-go kierowcy (nadgodziny niedziela + wtorki)\nKomentarz: Najpierw liczę stawkę godzinową z wynagrodzenia zasadniczego, potem doliczam wynagrodzenie za nadgodziny ze stosownymi dodatkami.\n\n\nKrok 1. Stawka godzinowa brutto\n7 600,00 / 160 h = 47,50 zł/h\n\n\nKrok 2. Nadgodziny – wycena\nNiedziela: 2 h z dodatkiem +100% (czyli 200% stawki)\n2 h × 47,50 × 2,00 = 190,00 zł\n\n\nWtorki: 2 dni × 3 h = 6 h z dodatkiem +50% (czyli 150% stawki)\n6 h × 47,50 × 1,50 = 427,50 zł\n\n\nRazem nadgodziny = 190,00 + 427,50 = 617,50 zł\n\n\nKrok 3. Brutto z nadgodzinami\n7 600,00 + 617,50 = 8 217,50 zł\n\n\nOdpowiedź – ETAP 2: płaca brutto 2-go kierowcy (z 2 h w niedzielę i 2×3 h we wtorki) = 8 217,50 zł.",
+    "highlights": [
+      "Odpowiedź – ETAP 1: płaca netto 1-go kierowcy = 5 499,71 zł.",
+      "Odpowiedź – ETAP 2: płaca brutto 2-go kierowcy (z 2 h w niedzielę i 2×3 h we wtorki) = 8 217,50 zł."
+    ]
+  },
+  {
+    "id": "task-w-3",
+    "code": "W-3",
+    "number": 3,
+    "title": "Zadanie 3 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo TransPol zatrudnia dwóch kierowców z wynagrodzeniem zasadniczym 8 200 zł brutto. Do obliczeń przyjmij następujące stawki:\n\n\n* ubezpieczenie emerytalne 20% (po połowie – 10% pracownik i 10% pracodawca),\n* ubezpieczenie rentowe 4% pracownik, 7% pracodawca,\n* ubezpieczenie chorobowe 2,5% pracownik,\n* ubezpieczenie wypadkowe 1,5% pracodawca,\n* ubezpieczenie zdrowotne 7% pracownik,\n* Fundusz Pracy 1% pracodawca,\n* Podatek dochodowy 17%,\n* Koszty uzyskania przychodu 150 zł/m-c,\n* Ulga podatkowa 80 zł/m-c.\n\n\nZałóż, że w miesiącu było 21 dni roboczych po 8 godzin dziennie (łącznie 168 godzin).\n\n\nOblicz:\nEtap 1 - płacę netto pierwszego kierowcy, który ma dodatek stażowy w wysokości 8%.\nEtap 2 - płacę brutto drugiego kierowcy, który przepracował dodatkowo 3 godz. w niedzielę (100%) i 4 godz. w środę (+50%)\nEtap 3 - łączny koszt pracodawcy za pierwszego kierowcę, czyli wszystkie koszty (wynagrodzenie + składki pracodawcy)",
+    "solution": "ETAP 1 – płaca netto 1-go kierowcy (dodatek stażowy 8%)\n\n\nKrok 1 - obliczamy brutto skorygowane o dodatek stażowy\nBrutto zasadnicze: 8 200,00 zł\nDodatek stażowy 8%: 8 200,00 × 8% = 656,00 zł\nBrutto po korektach: 8 200,00 + 656,00 = 8 856,00 zł\n\n\nKomentarz: doliczam dodatek do pensji zasadniczej.\n\n\nKrok 2 - obliczamy składki społeczne\n* Emerytalna 9%: 8 856,00 × 10% = 885,60 zł\n* Rentowa 4%: 8 856,00 × 4% = 354,24 zł\n* Chorobowa 2,5%: 8 856,00 × 2,5% = 221,40 zł\n* Suma składek społ.: 885,60 + 354,24 + 221,40 = 1 461,24 zł\n\n\nKomentarz: potrącenia ZUS finansowane przez pracownika.\n\n\nKrok 3 - obliczamy ubez. zdrow.\nPodstawa zdrowotna: 8 856,00 − 1 461,24 = 7 394,76 zł\nSkładka zdrowotna: 7 394,76 × 7% = 517,63 zł\n\n\nKomentarz: ubez. zdrowotne liczę od brutto po odjęciu składek społecznych.\n\n\nKrok 4 - obliczamy podatek dochodowy\nPodstawa opodatkowania: 8 856,00 − 1 461,24 − 150,00 = 7 244,76 zł → 7 245 zł\nZaliczka PIT 17% po uldze: 7 245 × 17% = 1 231,65; 1 231,65 − 80 = 1 151,65 zł → 1 152 zł\n\n\nKomentarz: podstawę i zaliczkę zaokrąglam do pełnych złotych; uwzględniam ulgę 80 zł.\n\n\nKrok 5 - obliczamy podatek dochodowy\nWynagrodzenie netto: 8 856,00 − 1 461,24 − 517,63 − 1 152,00 = 5 725,13 zł\n\n\nKomentarz: od brutto odejmuję składki pracownika, zdrowotną i PIT.\n\n\nEtap 1 - odpowiedź: 5 725,13 zł.\n\n\nETAP 2 – płaca brutto 2-go kierowcy (nadgodziny: niedziela +100%, środa +50%)\n\n\nKrok 1: obliczamy nadgodziny\nNominalny czas pracy: 21 × 8 h = 168 h\nStawka godzinowa z pensji zasadniczej: 8 200,00 / 168 = 48,81 zł/h\n\n\nNadgodziny niedzielne: 3 h × 48,81 × 200% = 3 × 97,62 = 292,86 zł\nNadgodziny środowe: 4 h × 48,81 × 150% = 4 × 73,22 = 292,88 zł\nRazem nadgodziny: 292,88 + 292,88 = 585,74 zł\n\n\nBrutto z nadgodzinami: 8 200,00 + 585,74 = 8 785,74 zł\nKomentarz: doliczam kwoty nadgodzin do płacy zasadniczej.\n\n\nEtap 2 - odpowiedź: 8 785,74 zł.\n\n\nETAP 3 – łączny koszt pracodawcy za 1-go kierowcę\nPodstawa składek pracodawcy: brutto po korektach z ETAPU 1 = 8 856,00 zł\n\n\nSkładki pracodawcy: emerytalna 10% = 885,60 zł; rentowa 7% = 619,92 zł; wypadkowa 1,5% = 132,84 zł; FP 1% = 88,56 zł\n\n\nSuma składek pracodawcy: 885,60 + 619,92 + 132,84 + 88,56 = 1 726,92 zł\nKomentarz: to obciążenia finansowane przez pracodawcę.\n\n\nŁączny koszt pracodawcy: 8 856,00 + 1 726,92 = 10 582,92 zł\nKomentarz: koszt = wynagrodzenie brutto po korektach + składki pracodawcy.\n\n\nEtap 3 - odpowiedź: 10 582,92 zł.",
+    "highlights": []
+  },
+  {
+    "id": "task-w-4",
+    "code": "W-4",
+    "number": 4,
+    "title": "Zadanie 4 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo zatrudnia dwóch kierowców z wynagrodzeniem zasadniczym brutto 3 600,00 zł każdy. Przyjmij w miesiącu 20 dni roboczych po 8 godzin (łącznie 160 h). Zastosuj poniższe stawki: ubezpieczenie emerytalne 18% (9% pracownik, 9% pracodawca), rentowe 3,5% pracownik, 8% pracodawca, chorobowe 3% pracownik, wypadkowe 1% pracodawca, zdrowotne 6% pracownik, Fundusz Pracy 1% pracodawca, PIT 18%, koszt utraconych przychodów (KUP) 120 zł/mies., ulga podatkowa 60 zł/mies.\n\n\nOblicz\nETAP 1. Oblicz płacę netto pierwszego kierowcy, który wykorzystał 3 dni urlopu bezpłatnego. Dodatkowo podaj wysokość składki na ubezpieczenie zdrowotne tego kierowcy.\nETAP 2. Drugi kierowca pracował w nieplanowaną niedzielę 5 godzin (dodatek +100%, tj. 200% stawki). Oblicz zaliczkę na podatek dochodowy tego kierowcy za miesiąc.",
+    "solution": "ETAP 1 - płaca netto 1-go kierowcy\n\n\nKrok 1 - odliczenie urlopu bezpłatnego\nStawka godzinowa: 3 600,00 / 160 h = 22,50 zł/h\nKomentarz: wyznaczam stawkę do przeliczenia nieobecności.\n\n\nWartość urlopu bezpłatnego: 3 dni × 8 h × 22,50 = 540,00 zł\nKomentarz: obniżam wynagrodzenie o kwotę nieobecności.\n\n\nBrutto po korekcie: 3 600,00 − 540,00 = 3 060,00 zł\nKomentarz: ta kwota jest podstawą do składek i podatku.\n\n\nKrok 2 - składki społeczne pracownika\nemerytalna 9% = 3 060,00 × 0,09 = 275,40 zł;\nrentowa 3,5% = 3 060,00 × 0,035 = 107,10 zł;\nchorobowa 3% = 3 060,00 × 0,03 = 91,80 zł;\nsuma = 474,30 zł\n\n\nKomentarz: to obowiązkowe potrącenia ZUS po stronie pracownika.\nKrok 3 - ubezp. zdrow.\nPodstawa zdrowotna: 3 060,00 − 474,30 = 2 585,70 zł\nSkładka zdrowotna: 2 585,70 × 0,06 = 155,14 zł\n\n\nKomentarz: zdrowotne liczę od brutto pomniejszonego o składki społeczne.\n\n\nKrok 4 - podatek dochodowy\nPodstawa opodatkowania (pełne zł): 3 060,00 − 474,30 − 120,00 = 2 465,70 → 2 466 zł\nZaliczka PIT (pełne zł): 2 466 × 18% = 443,88; po uldze 60,00 → 383,88 → 384 zł\n\n\nKomentarz: podstawę i zaliczkę zaokrąglam do pełnych zł; stosuję ulgę.\n\n\nKrok 5 - płaca netto\nWynagrodzenie netto: 3 060,00 − 474,30 − 155,14 − 384,00 = 2 046,56 zł\nKomentarz: od skorygowanego brutto odejmuję składki społeczne, zdrowotną i podatek.\n\n\nEtap 1 - odpowiedź: płaca netto 1-go kierowcy = 2 046,56 zł; składka na ubezpieczenie zdrowotne tego kierowcy = 155,14 zł.\n\n\nETAP 2 - podatek dochodowy 2-go kierowcy\n\n\nKrok 1: obliczamy brutto skorygowane o nadgodziny\nStawka godzinowa: 3 600,00 / 160 h = 22,50 zł/h\nKomentarz: wyznaczam stawkę do wyceny nadgodzin.\n\n\nWynagrodzenie za nadgodziny niedzielne: 5 h × 22,50 × 2,00 = 225,00 zł\nKomentarz: niedziela z dodatkiem 100% = 200% stawki.\n\n\nBrutto z nadgodzinami: 3 600,00 + 225,00 = 3 825,00 zł\nKomentarz: to kwota, od której liczę składki i podatek.\n\n\nKrok 3: składki społ.\nemerytalna 9% = 3 825,00 × 0,09 = 344,25 zł;\nrentowa 3,5% = 3 825,00 × 0,035 = 133,88 zł;\nchorobowa 3% = 3 825,00 × 0,03 = 114,75 zł;\nsuma = 592,88 zł\n\n\nKomentarz: sumuję obowiązkowe składki społeczne przed podatkiem.\n\n\nKrok 3: podatek dochodowy\nPodstawa opodatkowania (pełne zł): 3 825,00 − 592,88 − 120,00 = 3 112,12 → 3 112 zł\nZaliczka PIT (pełne zł): 3 112 × 18% = 560,16; po uldze 60,00 → 500,16 → 500 zł\nKomentarz: obniżam podatek o ulgę i zaokrąglam do pełnych zł.\n\n\nEtap 2 - odpowiedź: zaliczka na podatek dochodowy 2-go kierowcy = 500 zł.",
+    "highlights": []
+  },
+  {
+    "id": "task-w-5",
+    "code": "W-5",
+    "number": 5,
+    "title": "Zadanie 5 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo zatrudnia dwóch kierowców. W miesiącu było 22 dni robocze po 8 godzin (łącznie 176 h). Stawka godzinowa wynosi 46,00 zł/h (wynagrodzenie zasadnicze miesięczne = 46 × 176). Kierowca 1 ma dodatek stażowy 11%, a kierowca 2 ma dodatek stażowy 22%.\nDodatkowo kierowca 2 przepracował w porze nocnej 3 godziny nadliczbowe z dodatkiem +100% (tj. płatne 200% stawki godzinowej).\n\n\nDo obliczeń przyjmij stawki (uproszczone):\nubezpieczenie emerytalne 18% (9% pracownik, 9% pracodawca),\nubezpieczenie rentowe 3,5% pracownik, 8% pracodawca,\nubezpieczenie chorobowe 3% pracownik,\nubezpieczenie wypadkowe 1% pracodawca,\nubezpieczenie zdrowotne 6% pracownik,\nFundusz Pracy 1% pracodawca,\nPIT 18%, KUP 120 zł/m-c, ulga podatkowa 60 zł/m-c.\n\n\nOblicz\nETAP 1. Oblicz płacę netto pierwszego kierowcy\nETAP 2. Oblicz wysokość składek społecznych drugiego kierowcy",
+    "solution": "ETAP 1 - płaca netto pierwszego kierowcy\n\n\nKrok 1 - brutto skorygowane\nWynagrodzenie zasadnicze miesięczne: 46,00 × 176 = 8 096,00 zł\nDodatek stażowy 11%: 8 096,00 × 11% = 889, –> dokładnie 890,56 zł (bo 8 096,00 × 0,11 = 890,56)\nBrutto po korekcie: 8 096,00 + 890,56 = 8 986,56 zł\n\n\nKrok 2 - składki społ.\nemerytalna 9% = 8 986,56 × 0,09 = 808,79 zł;\nrentowa 3,5% = 8 986,56 × 0,035 = 314,53 zł;\nchorobowa 3% = 8 986,56 × 0,03 = 269,60 zł;\nsuma = 1 392,92 zł\nKomentarz: to obowiązkowe potrącenia ZUS finansowane przez pracownika.\n\n\nKrok 3 - składka zdrow.\nPodstawa zdrowotna: 8 986,56 − 1 392,92 = 7 593,64 zł\nSkładka zdrowotna 6%: 7 593,64 × 0,06 = 455,62 zł\n\n\nKomentarz: podstawę do zdrowotnego stanowi brutto pomniejszone o składki społeczne.\n\n\nKrok 4 - podstawa opodatkowania\nPodstawa opodatkowania (pełne zł): 8 986,56 − 1 392,92 − 120,00 = 7 473,64 → 7 474 zł\nKomentarz: odejmuję KUP 120 zł i zaokrąglam do pełnych złotych.\n\n\nZaliczka PIT 18% po uldze (pełne zł): 7 474 × 18% = 1 345,32; 1 345,32 − 60,00 = 1 285,32 → 1 285 zł\nKomentarz: stosuję ulgę 60 zł i zaokrąglam zaliczkę do pełnych złotych.\n\n\nKrok 5 - wynagrodzenie netto\n8 986,56 − 1 392,92 − 455,62 − 1 285,00 = 5 853,02 zł\nKomentarz: od brutto odejmuję składki społeczne, zdrowotną i podatek.\n\n\nEtap 1 - odpowiedź: płaca netto pierwszego kierowcy = 5 853,02 zł. Dodatkowo: składka na ubezpieczenie zdrowotne tego kierowcy = 455,62 zł.\n\n\nETAP 2 - składki społeczne drugiego kierowcy\n\n\nKrok 1 - brutto skorygowane\nWynagrodzenie zasadnicze miesięczne: 46,00 × 176 = 8 096,00 zł\nDodatek stażowy 22%: 8 096,00 × 22% = 1 781,12 zł\nWynagrodzenie za nadgodziny nocne: 3 h × 46,00 × 200% = 276,00 zł\nRazem: 8 096,00 + 1 781,12 + 276,00 = 10 153,12 zł\n\n\nKrok 2 - składki społeczne\nemerytalna 9% = 10 153,12 × 0,09 = 913,78 zł;\nrentowa 3,5% = 10 153,12 × 0,035 = 355,36 zł;\nchorobowa 3% = 10 153,12 × 0,03 = 304,59 zł;\nsuma = 1 573,73 zł\n\n\nEtap 2 - odpowiedź: składki społeczne pracownika drugiego kierowcy wynoszą łącznie 1 573,73 zł (w tym: emerytalna 913,78 zł, rentowa 355,36 zł, chorobowa 304,59 zł).",
+    "highlights": []
+  },
+  {
+    "id": "task-w-8",
+    "code": "W-8",
+    "number": 8,
+    "title": "Zadanie 8 (W)",
+    "subtitle": "Rozliczenie płacy netto, nadgodzin i kosztów pracodawcy",
+    "category": "Wynagrodzenia i ZUS",
+    "categoryCode": "W",
+    "statement": "Przedsiębiorstwo zatrudnia dwóch kierowców. W miesiącu było 21 dni roboczych po 8 godzin (łącznie 168 h nominalnie). Stawka godzinowa wynosi 60,00 zł/h. Do obliczeń przyjmij (uproszczone, egzaminowe) stawki:\n* ubezpieczenie emerytalne 18% (9% pracownik, 9% pracodawca)\n* ubezpieczenie rentowe 3,5% pracownik, 8% pracodawca\n* ubezpieczenie chorobowe 3% pracownik\n* ubezpieczenie wypadkowe 1% pracodawca\n* ubezpieczenie zdrowotne 6% pracownik\n* Fundusz Pracy 1% pracodawca\n* PIT 18%, KUP 120 zł/m-c, ulga podatkowa 60 zł/m-c\n\n\nOblicz:\nEtap 1: Kierowca 1 wykorzystał 3 dni urlopu bezpłatnego oraz ma dodatek stażowy 12%. Oblicz płacę netto i łączną kwotę obowiązkowych składek pracownika.\nEtap 2: Kierowca 2 pracował w dwie nieplanowane niedziele po 2 godziny każda oraz wykorzystał 2 dni urlopu bezpłatnego. Oblicz płacę brutto.",
+    "solution": "Etap 1 - płaca netto pierwszego kierowcy oraz łączna kwota składek pracownika\n\n\nKrok 1 - brutto skorygowane\nNominalny czas pracy: 21 dni × 8 h = 168 h\nWynagrodzenie zasadnicze (miesięczne): 60,00 × 168 = 10 080,00 zł\nWartość urlopu bezpłatnego: 3 dni × 8 h × 60,00 = 1 440,00 zł\nBrutto po korekcie za urlop: 10 080,00 − 1 440,00 = 8 640,00 zł\nDodatek stażowy 12%: 8 640,00 × 12% = 1 036,80 zł\nBrutto po korektach (podstawa do składek i podatku): 8 640,00 + 1 036,80 = 9 676,80 zł\n\n\nKrok 2 - ubezpiecz. społ.\nEmerytalna 9% = 870,91 zł\nRentowa 3,5% = 338,69 zł\nChorobowa 3% = 290,30 zł\nSuma składek społecznych = 1 499,90 zł\n\n\nKrok 3 - ubezp. zdrow.\nPodstawa zdrowotna: 9 676,80 − 1 499,90 = 8 176,90 zł\nSkładka zdrowotna 6%: 8 176,90 × 6% = 490,61 zł\n\n\nKrok 4 - podatek dochodowy i płaca netto\nPodstawa opodatkowania (pełne zł): 9 676,80 − 1 499,90 − 120,00 = 8 056,90 zł → 8 057 zł\nZaliczka PIT 18% po uldze (pełne zł): 8 057 × 18% = 1 450,26; 1 450,26 − 60,00 = 1 390,26 zł → 1 390 zł\nWynagrodzenie netto: 9 676,80 − 1 499,90 − 490,61 − 1 390,00 = 6 296,29 zł\n\n\nKrok 5 - suma ubez. zdrow. i ubez. spolecznych\nŁączna kwota składek pracownika (społeczne + zdrowotna): 1 499,90 + 490,61 = 1 990,51 zł\n\n\nEtap 1 - odpowiedź: płaca netto pierwszego kierowcy = 6 296,29 zł; łączna kwota składek pracownika (emerytalna + rentowa + chorobowa + zdrowotna) = 1 990,51 zł.\n\n\nEtap 2 - płaca brutto drugiego kierowcy\nWynagrodzenie zasadnicze (miesięczne): 60,00 × 168 = 10 080,00 zł\nWartość urlopu bezpłatnego: 2 dni × 8 h × 60,00 = 960,00 zł\nBrutto po korekcie za urlop: 10 080,00 − 960,00 = 9 120,00 zł\n\n\nWynagrodzenie za nadgodziny niedzielne (+100%): 2 niedziele × 2 h × 60,00 × 200% = 4 h × 60,00 × 2,00 = 480,00 zł\n\n\nPłaca brutto drugiego kierowcy: 9 120,00 + 480,00 = 9 600,00 zł\n\n\nEtap 2 - odpowiedź: płaca brutto drugiego kierowcy = 9 600,00 zł.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-1",
+    "code": "L-1",
+    "number": 1,
+    "title": "Zadanie 1 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jesteś właścicielem przedsiębiorstwa transportowego POLTRANS, które otrzymało kontrakt na przewóz komponentów elektronicznych dla dużego producenta sprzętu AGD. Umowa obowiązuje przez 4 lata, a zlecenia są stałe i wysokie. Obecna flota nie wystarcza do realizacji całości zamówień, a wynajem pojazdów z zewnątrz okazał się zbyt kosztowny. W związku z tym planujesz wziąć w leasing 4 nowe samochody ciężarowe oraz zatrudnić 4 kierowców.\n\n\nPrzy obliczeniach należy przyjąć następujące dane i założenia:\nKoszty wstępne\n* cena jednego pojazdu (ciągnik + naczepa, 24 tony) → 480 000 zł\n* opłata wstępna za leasing → 12% wartości pojazdu\n* przygotowanie i rejestracja licencji → 1 200 zł na pojazd\n* koszt rekrutacji i szkolenia jednego kierowcy → 600 zł\n\n\nKoszty eksploatacyjne\n* płace z narzutami dla jednego kierowcy → 3 500 zł\n* płace z narzutami dla pozostałej administracji → 18 000 zł\n* ubezpieczenie majątku i OC firmy → 1 200 zł\n* stałe koszty administracyjno-biurowe → 2 400 zł za pojazd\n* rata leasingowa za jeden pojazd → 10 500 zł\n* eksploatacja techniczna (naprawy, przeglądy, opony) → 0,12 zł/tkm\n* inne koszty bieżące (np. opłaty drogowe, telematyka, parkingi) → 2 400 zł\n\n\nPozostałe dane\n* średnia wydajność jednego pojazdu → 9 000 tkm dziennie\n* liczba dni roboczych w roku → 210 dni\n* stawka za usługę transportową → 0,42 zł/tkm\n* podatek dochodowy → 28%\n\n\nOblicz:\nEtap 1: Koszty całkowite poniesione w pierwszym roku działalności (z uwzględnieniem kosztów wstępnych i eksploatacyjnych) i przychody uzyskane w pierwszym roku.\nEtap 2: Zysk netto lub stratę w pierwszym roku oraz oceń, czy inwestycja leasingowa jest korzystna finansowo dla przedsiębiorstwa.",
+    "solution": "Krok 1: Koszty wstępne\nOpłata wstępna: 480 000 × 12% × 4 = 230 400,00 zł\nKomentarz: 12% wartości pojazdu za każdy z 4 pojazdów.\n\n\nLicencje/rejestracje: 1 200 × 4 = 4 800,00 zł\nRekrutacja/szkolenie kierowców: 600 × 4 = 2 400,00 zł\n\n\nSuma kosztów wstępnych = 230 400,00 + 4 800,00 + 2 400,00 = 237 600,00 zł\n\n\nKrok 2: Koszty eksploatacyjne\nPłace kierowców: 3 500 × 4 × 12 = 168 000,00 zł\nAdministracja: 18 000 × 12 = 216 000,00 zł\nUbezpieczenia majątku/OC firmy: 1 200 × 12 = 14 400,00 zł\nKoszty stałe „za pojazd”: 2 400 × 4 × 12 = 115 200,00 zł\nRaty leasingowe: 10 500 × 4 × 12 = 504 000,00 zł\nInne koszty: 2 400 × 12 = 28 800,00 zł\nEksploatacja techniczna (tkm): (9 000 × 210 × 4) × 0,12 = 907 200,00 zł\n\n\nSuma kosztów eksploatacyjnych (rok) = 168 000 + 216 000 + 14 400 + 115 200 + 504 000 + 28 800 + 907 200 = 1 953 600,00 zł\n\n\nKrok 3: Koszty całkowite\nKoszty wstępne + eksploatacyjne = 237 600,00 + 1 953 600,00 = 2 191 200,00 zł\nKomentarz: pełny koszt roku 1, w tym uruchomienie i bieżące koszty.\n\n\nKrok 4: Przychody w pierwszym roku\nProdukcja tkm (rocznie): 9 000 × 210 × 4 = 7 560 000 tkm\nKomentarz: dzienna wydajność × dni robocze × liczba pojazdów.\n\n\nPrzychody: 7 560 000 × 0,42 = 3 175 200,00 zł\nKomentarz: stawka 0,42 zł za 1 tkm.\n\n\nKrok 5: Zysk lub strata netto w pierwszym roku\nZysk brutto = Przychody − Koszty całkowite = 3 175 200,00 − 2 191 200,00 = 984 000,00 zł\nKomentarz: wynik przed podatkiem.\n\n\nPodatek dochodowy 28% = 984 000,00 × 28% = 275 520,00 zł\nKomentarz: podatek liczony od dodatniego wyniku brutto.\n\n\nZysk netto = 984 000,00 − 275 520,00 = 708 480,00 zł\n\n\nEtap 1: Koszty całkowite wynoszą 2 191 200,00 zł. Przychody całkowite w pierwszym roku wyniosły 3 175 200,00 zł.\nEtap 2: Ponieważ zysk netto w roku 1 wynosi 708 480,00 zł, inwestycja jest finansowo korzystna w pierwszym roku realizacji kontraktu. Marża po opodatkowaniu jest wysoka, a przychody znacząco przewyższają koszty wstępne i roczne koszty eksploatacyjne. W przyszłych latach zysk będzie znacznie większy, bo nie będzie już kosztów wstępnych.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-2",
+    "code": "L-2",
+    "number": 2,
+    "title": "Zadanie 2 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jesteś właścicielem przedsiębiorstwa transportowego XEROX, które otrzymało kontrakt na przewóz komponentów elektronicznych dla dużego producenta telewizorów. Umowa obowiązuje przez 3 lata, a zlecenia są stałe i wysokie. Obecna flota nie wystarcza do realizacji całości zamówień, a wynajem pojazdów z zewnątrz okazał się zbyt kosztowny. W związku z tym planuje Pan/Pani wziąć w leasing 5 nowych samochodów ciężarowych oraz zatrudnić 5 kierowców.\nKoszty wstępne inwestycji (jednorazowe)\n* cena jednego pojazdu (ciągnik + naczepa, 24 t) → 510 000 zł\n* opłata wstępna za leasing → 11% wartości pojazdu\n* przygotowanie/rejestracja/licencja → 1 500 zł na pojazd\n* rekrutacja i szkolenie jednego kierowcy → 750 zł\n\n\nKoszty eksploatacyjne (miesięczne)\n* płace z narzutami dla jednego kierowcy → 3 800 zł\n* płace z narzutami dla administracji → 19 500 zł\n* ubezpieczenie majątku i OC firmy → 1 350 zł\n* stałe koszty „za pojazd” → 2 700 zł/pojazd\n* rata leasingowa → 11 200 zł/pojazd\n* eksploatacja techniczna → 0,14 zł/tkm\n* inne koszty bieżące → 2 100 zł\n\n\nPozostałe dane\n* średnia wydajność jednego pojazdu → 8 500 tkm dziennie\n* liczba dni roboczych w roku → 220 dni\n* stawka za usługę transportową → 0,45 zł/tkm\n* podatek dochodowy → 27%\n\n\nOblicz:\nEtap 1: Koszty całkowite poniesione w pierwszym roku oraz przychody uzyskane w pierwszym roku.\nEtap 2: Zysk netto lub stratę uzyskane w pierwszym roku oraz oceń, czy inwestycja jest dla firmy korzystna.",
+    "solution": "Krok 1: Koszty wstępne\nopłata wstępna = 510 000 × 11% × 5 = 280 500,00 zł\nKomentarz: 11% wartości pojazdu dla 5 sztuk.\n\n\nlicencje/rejestracje = 1 500 × 5 = 7 500,00 zł\nrekrutacja i szkolenie = 750 × 5 = 3 750,00 zł\nSuma kosztów wstępnych = 280 500,00 + 7 500,00 + 3 750,00 = 291 750,00 zł\n\n\nKrok 2: Koszty eksploatacyjne\npłace kierowców = 3 800 × 5 × 12 = 228 000,00 zł\nadministracja = 19 500 × 12 = 234 000,00 zł\nubezpieczenia = 1 350 × 12 = 16 200,00 zł\nkoszty stałe „za pojazd” = 2 700 × 5 × 12 = 162 000,00 zł\nrata leasingowa = 11 200 × 5 × 12 = 672 000,00 zł\ninne koszty = 2 100 × 12 = 25 200,00 zł\n\n\neksploatacja techniczna (tkm) = (8 500 × 220 × 5) × 0,14 = 1 309 000,00 zł\nKomentarz: 8 500 tkm/dzień × 220 dni × 5 pojazdów × 0,14 zł/tkm.\n\n\nSuma kosztów eksploatacyjnych (rok) =\n228 000,00 + 234 000,00 + 16 200,00 + 162 000,00 + 672 000,00 + 25 200,00 + 1 309 000,00 = 2 646 400,00 zł\n\n\nKrok 3: Koszty całkowite\nKoszty całkowite roku 1 = koszty wstępne + eksploatacyjne = 291 750,00 + 2 646 400,00 = 2 938 150,00 zł\n\n\nKrok 4: Przychody w pierwszym roku\nprodukcja tkm (rocznie) = 8 500 × 220 × 5 = 9 350 000 tkm\nKomentarz: dzienna wydajność × dni robocze × liczba pojazdów.\n\n\nprzychody = 9 350 000 × 0,45 = 4 207 500,00 zł\n\n\nKrok 5: Zysk netto/strata w pierwszym roku\nzysk brutto = przychody − koszty całkowite =\n4 207 500,00 − 2 938 150,00 = 1 269 350,00 zł\n\n\npodatek dochodowy 27% = 1 269 350,00 × 27% = 342 724,50 zł ≈ 342 725 zł (zaokrąglamy do pełnej kwoty podatek)\n\n\nzysk netto = 1 269 350,00 − 342 724,50 = 926 625,00 zł\n\n\nEtap 1: Koszty całkowite wynoszą 2 938 150,00 zł. Przychody całkowite w pierwszym roku wyniosły 4 207 500,00 zł.\nEtap 2: W pierwszym roku projekt generuje dodatni zysk netto 926 625,00 zł, więc inwestycja leasingowa jest finansowo korzystna. Przychody znacząco przewyższają łączne koszty (wstępne + roczne eksploatacyjne), co potwierdza opłacalność przedsięwzięcia. W przyszłych latach zysk będzie znacznie większy, bo nie będzie już kosztów wstępnych.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-3",
+    "code": "L-3",
+    "number": 3,
+    "title": "Zadanie 3 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jest Pan/Pani właścicielem przedsiębiorstwa transportowego LOGI-MAX, które podpisało kontrakt na przewóz komponentów elektronicznych. Umowa obowiązuje 3 lata. Obecna flota nie wystarcza, a długoterminowy wynajem zewnętrzny jest nieopłacalny. Plan: leasing 6 zestawów ciężarowych oraz zatrudnienie 6 kierowców.\n\n\nKoszty wstępne:\n* cena jednego zestawu (ciągnik + naczepa, 24 t) → 520 000 zł\n* opłata wstępna za leasing → 8% wartości pojazdu\n* licencja/rejestracja → 1 400 zł na pojazd\n* rekrutacja i szkolenie kierowcy → 700 zł na kierowcę\n\n\nKoszty eksploatacyjne:\n* płace z narzutami – kierowca → 4 100 zł / kierowcę\n* płace z narzutami – administracja → 22 000 zł\n* ubezpieczenia majątku/OC firmy → 1 600 zł\n* koszty stałe „za pojazd” → 3 000 zł / pojazd\n* rata leasingowa → 12 500 zł / pojazd\n* eksploatacja techniczna → 0,13 zł/tkm (rok 1), 0,24 zł/tkm (rok 2 i 3)\n* inne koszty → 2 300 zł\n\n\nPozostałe dane:\n* wydajność jednego pojazdu → 8 800 tkm/dzień\n* dni robocze w roku → rok 1 – 220 dni, rok 2 i 3 – 210 dni\n* cena za usługę → rok 1 – 0,44 zł/tkm, rok 2 i 3 – 0,28 zł/tkm\n* podatek dochodowy → 26%\nOblicz:\nEtap 1: Koszty całkowite oraz przychód w 1 roku\nEtap 2: Zysk netto/stratę w roku 1 oraz wynik netto w roku 2. Oprócz tego oceń opłacalność inwestycji",
+    "solution": "Krok 1: Koszty wstępne\nopłata wstępna: 520 000 × 8% × 6 = 249 600,00 zł\nKomentarz: 8% za każdy z 6 pojazdów.\n\n\nlicencje/rejestracje: 1 400 × 6 = 8 400,00 zł\nrekrutacja i szkolenia: 700 × 6 = 4 200,00 zł\nSuma kosztów wstępnych: 249 600,00 + 8 400,00 + 4 200,00 = 262 200,00 zł\n\n\nKrok 2: Koszty eksploatacyjne rok 1\npłace kierowców: 4 100 × 6 × 12 = 295 200,00 zł\nadministracja: 22 000 × 12 = 264 000,00 zł\nubezpieczenia: 1 600 × 12 = 19 200,00 zł\nkoszty stałe „za pojazd”: 3 000 × 6 × 12 = 216 000,00 zł\nrata leasingowa: 12 500 × 6 × 12 = 900 000,00 zł\ninne koszty: 2 300 × 12 = 27 600,00 zł\neksploatacja techniczna (tkm): (8 800 × 220 × 6) × 0,13 = 1 510 080,00 zł\n\n\nSuma kosztów eksploatacyjnych: 295 200 + 264 000 + 19 200 + 216 000 + 900 000 + 27 600 + 1 510 080 = 3 232 080,00 zł\n\n\nKrok 3: Koszty całkowite i przychody w 1 roku\nKC: 262 200,00 + 3 232 080,00 = 3 494 280,00 zł\nP: tkm/rok: 8 800 × 220 × 6 = 11 616 000 tkm, 11 616 000 × 0,44 = 5 111 040,00 zł\n\n\nEtap 1: Koszty całkowite w 1 roku wynoszą 3 494 280,00 zł, a przychody w 1 roku wynoszą 5 111 040,00 zł.\n\n\nKrok 4: Zysk netto/strata w roku 1\nzysk brutto: 5 111 040,00 − 3 494 280,00 = 1 616 760,00 zł\npodatek 26%: 1 616 760,00 × 26% = 420 357,60 zł ≈ 420 358 zł\nzysk netto: 1 616 760,00 − 420 358,00 = 1 196 402,00 zł\n\n\nKrok 5: Wynik netto w roku 2\ndni 210, cena 0,28 zł/tkm, eksploatacja 0,24 zł/tkm. Pozostałe koszty miesięczne bez zmian.\n\n\ntkm/rok: 8 800 × 210 × 6 = 11 088 000 tkm\nprzychody: 11 088 000 × 0,28 = 3 104 640,00 zł\neksploatacja tkm: 11 088 000 × 0,24 = 2 661 120,00 zł\n\n\nkoszty stałe/miesięczne (bez opłat wstępnych, bo to drugi rok): = 295 200 + 264 000 + 19 200 + 216 000 + 900 000 + 27 600 = 1 722 000,00 zł\n\n\nkoszty całkowite: 1 722 000,00 + 2 661 120,00 = 4 383 120,00 zł\nzysk brutto: 3 104 640,00 − 4 383 120,00 = −1 278 480,00 zł\npodatek: 0,00 zł (strata)\nwynik netto rok 2: −1 278 480,00 zł\n\n\n(Uwaga: w roku 3 przy takich samych parametrach jak rok 2 wynik netto będzie identyczny: −1 278 480,00 zł.)\n\n\nKrok 6: Ocena opłacalności\nsuma netto trzech lat inwestycji = rok 1 ( +1 196 402,40 ) + rok 2 ( −1 278 480,00 ) + rok 3 ( −1 278 480,00 ) = −1 360 557,60 zł\n\n\nEtap 2: Zysk w pierwszym roku wyniesie 1 196 402,40 zł, natomiast drugi rok i trzeci przyniesie stratę w każdym roku po -1 278 480,00 zł. Cała inwestycja w horyzoncie 3 lat jest nieopłacalna. Choć rok 1 przynosi wyraźny zysk, to lata 2-3 generują wysokie straty (spadek stawek i wzrost kosztu eksploatacji), co daje ujemny wynik łączny −1 360 557,60 zł.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-4",
+    "code": "L-4",
+    "number": 4,
+    "title": "Zadanie 4 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jesteś właścicielem firmy transportowej NOVA-TRANS, która podpisała 3-letni kontrakt na przewóz komponentów. Aby zrealizować zlecenia, planujesz wziąć w leasing 4 zestawy ciężarowe i zatrudnić 4 kierowców.\n\n\nKoszty wstępne:\n* cena jednego zestawu (ciągnik + naczepa, 24 t) → 560 000 zł\n* opłata wstępna → 15% wartości pojazdu\n* licencja/rejestracja → 1 600 zł/pojazd\n* rekrutacja i szkolenie kierowcy → 650 zł/os.\n\n\nKoszty eksploatacyjne\n* płace z narzutami – kierowca → 4 200 zł/os.\n* płace z narzutami – administracja → 19 000 zł\n* ubezpieczenia majątku/OC firmy → 1 500 zł\n* koszty stałe „za pojazd” → 2 800 zł/pojazd\n* rata leasingowa → 12 200 zł/pojazd\n* inne koszty → 2 200 zł\n* eksploatacja techniczna → 0,11 zł/tkm (rok 1), 0,09 zł/tkm (rok 2–3)\n\n\nPozostałe dane:\n* wydajność jednego pojazdu: 9 200 tkm/dzień\n* dni robocze: rok 1 – 205, rok 2 – 215, rok 3 – 225\n* stawka za usługę: rok 1 – 0,31 zł/tkm, rok 2 – 0,38 zł/tkm, rok 3 – 0,40 zł/tkm\n* podatek dochodowy: 25%\n\n\nOblicz:\nEtap 1: Koszty całkowite, przychody i zysk netto/stratę w roku 1\nEtap 2: Wynik netto w roku 2 i w roku 3 oraz oceń opłacalność inwestycji",
+    "solution": "Krok 1: Koszty wstępne w roku 1\nOpłata wstępna: 560 000 × 15% × 4 = 336 000,00 zł\nLicencje/rejestracje: 1 600 × 4 = 6 400,00 zł\nRekrutacja/szkolenia: 650 × 4 = 2 600,00 zł\nSuma kosztów wstępnych = 336 000,00 + 6 400,00 + 2 600,00 = 345 000,00 zł\n\n\nKrok 2: Koszty eksploatacyjne w roku 1\nPłace kierowców: 4 200 × 4 × 12 = 201 600,00 zł\nAdministracja: 19 000 × 12 = 228 000,00 zł\nUbezpieczenia: 1 500 × 12 = 18 000,00 zł\nKoszty stałe „za pojazd”: 2 800 × 4 × 12 = 134 400,00 zł\nRaty leasingowe: 12 200 × 4 × 12 = 585 600,00 zł\nInne koszty: 2 200 × 12 = 26 400,00 zł\n\n\nEksploatacja techniczna (tkm):\n– tkm/rok (rok 1) = 9 200 × 205 × 4 = 7 544 000 tkm\n– koszt zmienny = 7 544 000 × 0,11 = 829 840,00 zł\n\n\nSuma kosztów eksploatacyjnych (rok 1) =\n201 600 + 228 000 + 18 000 + 134 400 + 585 600 + 26 400 + 829 840 = 2 023 840,00 zł\n\n\nKoszty całkowite – rok 1 = koszty wstępne + eksploatacyjne = 345 000,00 + 2 023 840,00 = 2 368 840,00 zł\n\n\nKrok 3: Przychody i zysk netto/strata w roku 1\nPrzychody = tkm/rok × stawka = 7 544 000 × 0,31 = 2 338 640,00 zł\nKomentarz: stawka za 1 tkm w roku 1 to 0,31 zł.\n\n\nZysk brutto = 2 338 640,00 − 2 368 840,00 = −30 200,00 zł\nKomentarz: niewielka strata brutto w pierwszym roku, głównie z powodu kosztów wstępnych.\n\n\nPodatek dochodowy (25% od zysku dodatniego) = 0,00 zł\nWynik netto rok 1 = −30 200,00 zł\n\n\nEtap 1: Koszty calkowitę wyniosą 2 368 840,00 zł, przychody wyniosą 2 338 640,00 zł, a w pierwszym roku firma zanotuje stratę w wysokości 30 200,00 zł.\n\n\nKrok 4: Wynik netto w roku 2 i w roku 3\nRok 2\n– tkm/rok: 9 200 × 215 × 4 = 7 912 000 tkm\n– przychody: 7 912 000 × 0,38 = 3 006 560,00 zł\n– koszty zmienne (0,09 zł/tkm): 7 912 000 × 0,09 = 712 080,00 zł\n– koszty stałe/miesięczne (bez kosztów wstępnych; jak w r.1 bez pozycji tkm):\n201 600 + 228 000 + 18 000 + 134 400 + 585 600 + 26 400 = 1 194 000,00 zł\n– koszty całkowite  = 1 194 000,00 + 712 080,00 = 1 906 080,00 zł\n– zysk brutto  = 3 006 560,00 − 1 906 080,00 = 1 100 480,00 zł\n– podatek 25% = 275 120,00 zł\n– wynik netto  = 1 100 480,00 − 275 120,00 = 825 360,00 zł\n\n\nRok 3\n– tkm/rok: 9 200 × 225 × 4 = 8 280 000 tkm\n– przychody: 8 280 000 × 0,40 = 3 312 000,00 zł\n– koszty zmienne (0,09 zł/tkm): 8 280 000 × 0,09 = 745 200,00 zł\n– koszty stałe/miesięczne: 1 194 000,00 zł (jak wyżej)\n– koszty całkowite  = 1 194 000,00 + 745 200,00 = 1 939 200,00 zł\n– zysk brutto  = 3 312 000,00 − 1 939 200,00 = 1 372 800,00 zł\n– podatek 25% = 343 200,00 zł\n– wynik netto  = 1 372 800,00 − 343 200,00 = 1 029 600,00 zł\n\n\nKrok 5: Ocena inwestycji\nSuma 3-letnia = (−30 200,00) + 825 360,00 + 1 029 600,00 = 1 824 760,00 zł\nKomentarz: roczna strata początkowa jest niewielka i zostaje z nawiązką odrobiona w latach 2–3.\n\n\nEtap 2: Wynik netto w roku drugim wyniesie 825 360,00 zł, natomiast w roku trzecim 1 029 600,00 zł. Cała inwestycja w horyzoncie trzyletnim jest opłacalna pomimo małej straty w pierwszym roku. Łączy zysk netto wyniesie 1 824 760,00 zł.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-9",
+    "code": "L-9",
+    "number": 9,
+    "title": "Zadanie 9 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jest Pan/Pani dyrektorem przedsiębiorstwa przewozowego FRESH-LINE, które podpisało 3-letni kontrakt na transport produktów farmaceutycznych wymagających kontrolowanej temperatury. Aktualna flota nie pokrywa pełnego zapotrzebowania, a długoterminowy wynajem pojazdów zewnętrznych okazał się nieopłacalny. W związku z tym należy rozważyć leasing 2 nowych zestawów izotermicznych (ciągnik + naczepa, 22 t) oraz zatrudnienie 3 kierowców.\n\n\nKoszty wstępne:\n* cena jednego zestawu → 780 000 zł\n* opłata wstępna za leasing → 12% wartości pojazdu\n* zmiana licencji/rejestracja → 600 zł/pojazd\n* koszty rekrutacji i szkolenia → 900 zł/kierowcę\n\n\nKoszty eksploatacyjne:\n* płace kierowców z narzutami →3 800 zł/kierowcę\n* płace pozostałych pracowników z narzutami → 6 500 zł\n* ubezpieczenie ludzi i majątku → 1 200 zł\n* koszty stałe „za pojazd” → 2 300 zł/pojazd\n* koszty zależne od pracy przewozowe → 0,17 zł/tkm\n* raty leasingowe z odsetkami → 13 800 zł/pojazd\n* inne koszty bieżące → 1 800 zł/mies.\n\n\nPozostałe dane:\n* podatek dochodowy (CIT) → 20%\n* planowana wydajność jednego pojazdu → 8 600 tkm/dzień\n* cena za realizację usługi → 0,55 zł/tkm\n* liczba dni pracy pojazdu w roku → 180\n\n\nOblicz:\nEtap 1: Koszty całkowite, przychody, zysk netto/stratę poniesione w pierwszym roku.\nEtap 2: Ocenić, czy inwestycja jest dla firmy korzystna.",
+    "solution": "Krok 1: Koszty całkowite\nOpłata wstępna: 780 000 × 12% × 2 = 187 200,00 zł\nLicencje/rejestracje: 600 × 2 = 1 200,00 zł\nRekrutacja i szkolenia: 900 × 3 = 2 700,00 zł\nSuma kosztów wstępnych = 191 100,00 zł\n\n\nPłace kierowców: 3 800 × 3 × 12 = 136 800,00 zł\nPłace administracji: 6 500 × 12 = 78 000,00 zł\nUbezpieczenia: 1 200 × 12 = 14 400,00 zł\nKoszty stałe „za pojazd”: 2 300 × 2 × 12 = 55 200,00 zł\nRaty leasingowe: 13 800 × 2 × 12 = 331 200,00 zł\nInne koszty: 1 800 × 12 = 21 600,00 zł\nRoczna produkcja tkm: 8 600 × 180 × 2 = 3 096 000 tkm\nKoszt zmienny: 3 096 000 × 0,17 = 526 320,00 zł\nSuma kosztów eksploatacyjnych = 1 163 520,00 zł\n\n\nKoszty całkowite:\n191 100,00 + 1 163 520,00 = 1 354 620,00 zł\n\n\nKrok 2: Przychody, zysk netto/strata\nCena 0,55 zł/tkm × 3 096 000 tkm = 1 702 800,00 zł\nDochód brutto: 1 702 800,00 − 1 354 620,00 = 348 180,00 zł\nPodatek dochodowy (20%): 348 180,00 × 20% = 69 636,00 zł\nZysk netto: 348 180,00 − 69 636,00 = 278 544,00 zł\n\n\nKrok 3: Ocena opłacalności\nW roku 1 przychody przewyższają koszty całkowite, a zysk netto = 278 544,00 zł, więc inwestycja jest korzystna w pierwszym roku przy założonych parametrach.",
+    "highlights": []
+  },
+  {
+    "id": "task-l-11",
+    "code": "L-11",
+    "number": 11,
+    "title": "Zadanie 11 (L)",
+    "subtitle": "Analiza kosztów leasingu i opłacalności kontraktu",
+    "category": "Leasing i opłacalność kontraktu",
+    "categoryCode": "L",
+    "statement": "Jest Pan/i właścicielem rozwijającego się przedsiębiorstwa przewozowego, mającego podpisaną umowę ze spedytorem na przewóz ładunków masowych na okres czterech lat. Przedsiębiorstwo posiada na własność 1 samochód ciężarowy z nadwoziem typu „plandeka” i zatrudnia 1 kierowcę. Niestety moce przewozowe firmy są zbyt niskie, aby zrealizować miesięczne zamówienia w całości. W związku z tym należy podjąć decyzję o leasingu 2 zestawów pojazdów do przewozu ładunków masowych oraz o zatrudnieniu dodatkowo 3 kierowców.\n\n\nKoszty wstępne:\n* cena jednego zestawu (ciągnik + naczepa 24 t): 680 000 zł,\n* opłata wstępna na leasing: 14% wartości zestawu,\n* opłata za wpis z licencji: 880 zł za pojazd,\n* koszty zatrudnienia kierowcy: 950 zł za kierowcę.\n\n\nKoszty eksploatacyjne:\n* płace kierowców z narzutami: 7 200 zł / kierowcę,\n* płace pozostałych pracowników: 14 000 zł,\n* ubezpieczenia ludzi i majątku: 1 100 zł,\n* koszt stały (bez opłat leasingowych): 3 000 zł / pojazd,\n* raty leasingowe z odsetkami: 14 000 zł / pojazd,\n* inne koszty: 3 400 zł,\n* koszty zależne od pracy przewozowej: dla jednego pojazdu 5,50 zł/km, dla dwóch pozostałych 6,50 zł/km.\n\n\nPozostałe dane:\n* Podatek dochodowy: 40%.\n* Średnia miesięczna wydajność: jeden pojazd 13 000 km, dwa pozostałe po 9 500 km.\n\n\nOblicz:\nEtap 1: Koszty wstępne inwestycji i koszty eksploatacyjne przedsiębiorstwa w pierwszym roku.\nEtap 2: Średnią cenę (zł/km) dla wszystkich pojazdów, która gwarantuje 12% nadwyżki przychodu względem kosztów poprzedniego roku. Następnie policzyć przychód w drugim roku gwarantujący 10% nadwyżkę wyłącznie względem kosztów drugiego roku, wyznaczyć zysk netto/stratę w kolejnym roku i ocenić, czy inwestycja jest korzystna.",
+    "solution": "Krok 1: Koszty całkowite\nOpłata wstępna: 680 000 × 14% × 2 = 190 400 zł\nLicencje/rejestracje: 880 × 2 = 1 760 zł\nRekrutacja kierowców: 950 × 3 = 2 850 zł\nSuma kosztów wstępnych = 195 010 zł\nPłace kierowców: 7 200 × 4 × 12 = 345 600 zł\nPłace pozostałych pracowników: 14 000 × 12 = 168 000 zł\nUbezpieczenia ludzi i majątku: 1 100 × 12 = 13 200 zł\nKoszty stałe „za pojazd”: 3 000 × 3 × 12 = 108 000 zł\nRaty leasingowe: 14 000 × 2 × 12 = 336 000 zł\nInne koszty: 3 400 × 12 = 40 800 zł\nRoczna praca przewozowa: (13 000 + 9 500 + 9 500) × 12 = 384 000 km\nKoszt zmienny: (13 000 × 5,50 × 12) + (9 500 × 6,50 × 2 × 12) = 2 340 000 zł\nSuma kosztów eksploatacyjnych = 3 351 600 zł\n\n\nKoszty całkowite: 195 010 + 3 351 600 = 3 546 610 zł\n\n\nKrok 2: Średnia cena za km przy 12% nadwyżki\nKoszty całkowite poprzedniego roku = 3 546 610 zł\nWymagany przychód: 3 546 610 × 1,12 = 3 972 203,20 zł\nŚrednia cena: 3 972 203,20 ÷ 384 000 = 10,34 zł/km\n\n\nKrok 3: Przychód w drugim roku przy 10% nadwyżki\nKoszty eksploatacyjne drugiego roku = 3 351 600 zł\nWymagany przychód: 3 351 600 × 1,1 = 3 686 760 zł\nDochód brutto: 3 686 760 − 3 351 600 = 335 160 zł\nPodatek dochodowy (40%): 335 160 × 40% = 134 064 zł\nZysk netto: 335 160 − 134 064 = 201 096 zł\n\n\nKrok 4: Ocena opłacalności\nW drugim roku wymagany przychód wynosi 3 686 760 zł, co zapewnia 10% nadwyżki względem kosztów eksploatacyjnych drugiego roku. Zysk netto wynosi 201 096 zł. Inwestycję można uznać za korzystną przy założonych parametrach, ponieważ przedsiębiorstwo osiąga dodatni wynik finansowy.",
+    "highlights": []
+  }
+]

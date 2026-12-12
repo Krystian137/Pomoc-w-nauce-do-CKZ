@@ -1,0 +1,119 @@
+﻿Zadania 1
+Przedsiębiorstwo Jarex zatrudnia dwóch kierowców zarabiających brutto po 3 950 zł. Do obliczeń zakładamy następujące stawki:
+
+
+* ubezpieczenie emerytalne 18% (płacone po połowie przez pracownika i pracodawcę),
+* ubezpieczenie rentowe 3,5% - pracownik, 8% - pracodawca
+* ubezpieczenie chorobowe 3% (pracownik),
+* ubezpieczenie wypadkowe 1% (pracodawca),
+* ubezpieczenie zdrowotne 6% (pracownik),
+* Fundusz Pracy 1% (pracodawca).
+
+
+Podatek dochodowy od wynagrodzenia: 18%.
+
+
+W celu dokonania obliczeń należy przyjąć, że liczba dni roboczych w miesiącu wynosi 21, a nominalny czas pracy 8 godzin dziennie (razem 168 h/m-c). Należy przyjąć, że kierowcy nie mają innych potrąceń niż wymienione w zadaniu. Dla każdego kierowcy do obliczeń należy uwzględnić koszt uzyskania przychodu – 120 zł/m-c oraz ulgę podatkową w wysokości 60 zł/m-c.
+
+
+Oblicz
+ETAP 1 - Płacę netto 1-go kierowcy.
+ETAP 2 - Płacę brutto 2-go kierowcy przy założeniu pracy w godzinach nadliczbowych w liczbie 8 godz. (praca w niedzielę); dodatek za nadgodziny w niedzielę przyjmij 100% (czyli płatne 200% stawki godzinowej).
+ETAP 3 - Jaką kwotę obciążeń z tytułu wynagrodzenia 1-go kierowcy ponosi pracodawca (łącznie z jego wynagrodzeniem).
+
+
+WAŻNE
+Nie wystarczą same obliczenia. Do każdego obliczenia musisz dodać komentarz, co aktualnie liczysz. Dodatkowo do każdego pytania (etapu) musi być udzielona odpowiedź. Pamiętaj, że zaokrąglasz do pełnych złotych w etapie wyliczania podatku dochodowego - zaokrąglij podstawę opodatkowania i zaliczkę na podatek dochodowy. Resztę kwot podawaj do 0,01 zł.
+________________
+
+
+Zadanie 1 - Odpowiedź
+Krok 1. Dane podstawowe
+Wynagrodzenie brutto = 3 950,00 zł
+KUP = 120,00 zł
+Ulga podatkowa = 60,00 zł
+Stawki składek pracownika:
+Emerytalna 9% (połowa z 18%)
+Rentowa 3,5%
+Chorobowa 3%
+Zdrowotna 6%
+
+
+Krok 2. Składki społeczne pracownika (liczone od brutto)
+* Emerytalna: 3 950 × 9% = 355,50 zł
+* Rentowa: 3 950 × 3,5% = 138,25 zł
+* Chorobowa: 3 950 × 3% = 118,50 zł
+* Suma składek społecznych = 612,25 zł
+Komentarz: To kwota potrącana z brutto na obowiązkowe ubezpieczenia społeczne pracownika.
+
+
+Krok 3. Podstawa zdrowotna
+= Brutto − składki społeczne = 3 950,00 − 612,25 = 3 337,75 zł
+
+
+Krok 4. Składka zdrowotna (6%)
+= 3 337,75 × 6% = 200,27 zł
+
+
+Krok 5. Podstawa opodatkowania (zaokrąglenie do pełnych zł)
+= Brutto − składki społeczne − KUP
+= 3 950,00 − 612,25 − 120,00 = 3 217,75 zł → 3 218 zł
+
+
+Krok 6. Zaliczka na PIT
+= 3 218 × 18% = 579,24 zł
+Po uldze 60 zł = 579,24 − 60 = 519,24 zł → 519 zł (pełne zł)
+
+
+Krok 7. Wynagrodzenie netto
+= Brutto − składki społeczne − składka zdrowotna − PIT
+= 3 950,00 − 612,25 − 200,27 − 519,00
+= 2 618,48 zł
+
+
+👉 Odpowiedź do ETAP 1: Płaca netto 1-go kierowcy wynosi 2 618,48 zł.
+
+
+ETAP 2 – Płaca brutto 2-go kierowcy (z nadgodzinami w niedzielę)
+Krok 1. Nominalny czas pracy
+21 dni × 8 h = 168 h
+
+
+Krok 2. Stawka godzinowa brutto
+3 950,00 / 168 = 23,51 zł/h
+
+
+Krok 3. Wynagrodzenie za nadgodziny (8 h × 200% stawki)
+= 8 h × 23,51 zł × 2 = 376,16 zł
+
+
+Krok 4. Brutto z nadgodzinami
+= 3 950,00 + 376,16 = 4 326,16 zł
+
+
+👉 Odpowiedź do ETAP 2: Płaca brutto 2-go kierowcy (z 8 godzinami niedzielnych nadgodzin) wynosi 4 326,16 zł.
+
+
+ETAP 3 – Koszt pracodawcy za 1-go kierowcę
+Dane – składki pracodawcy:
+* Emerytalna 9%
+* Rentowa 8%
+* Wypadkowa 1%
+* Fundusz Pracy 1%
+
+
+Krok 1. Składki pracodawcy (od brutto 3 950,00 zł)
+* Emerytalna: 3 950 × 9% = 355,50 zł
+* Rentowa: 3 950 × 8% = 316,00 zł
+* Wypadkowa: 3 950 × 1% = 39,50 zł
+* Fundusz Pracy: 3 950 × 1% = 39,50 zł
+Suma składek pracodawcy = 750,50 zł
+Komentarz: To dodatkowe obciążenia, które pracodawca musi zapłacić do ZUS oprócz brutto.
+
+
+Krok 2. Łączny koszt pracodawcy
+= Brutto + składki pracodawcy
+= 3 950,00 + 750,50 = 4 700,50 zł
+
+
+👉 Odpowiedź do ETAP 3: Łączny koszt pracodawcy z tytułu wynagrodzenia 1-go kierowcy wynosi 4 700,50 zł.
